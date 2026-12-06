@@ -1,0 +1,359 @@
+{
+  "prod": "B:v2",
+  "grounding_tools": [
+    "kg_find_vendor",
+    "kg_find_item",
+    "kg_get_item"
+  ],
+  "dev_baseline_errors": {
+    "total": 400,
+    "by_family": {
+      "lines.*.description": 83,
+      "lines.*.sku": 68,
+      "lines.*.unit_price": 37,
+      "lines.*.quantity": 33,
+      "vendor_name": 26,
+      "po_number": 26,
+      "lines.*.quantity_received": 26,
+      "lines.*.amount": 20,
+      "total": 14,
+      "tax": 11,
+      "invoice_date": 10,
+      "invoice_number": 9,
+      "gr_number": 9,
+      "receipt_date": 8,
+      "subtotal": 7,
+      "vendor_id": 7,
+      "po_date": 6
+    }
+  },
+  "dev_taxonomy": {
+    "lines.*.description": {
+      "OCR look-alike characters (0/O, 1/l, 5/S...)": 44,
+      "spacing": 12,
+      "missed (null)": 12,
+      "other character substitution": 10,
+      "truncation": 4,
+      "other edit": 1
+    },
+    "vendor_name": {
+      "truncation": 9,
+      "OCR look-alike characters (0/O, 1/l, 5/S...)": 7,
+      "missed (null)": 5,
+      "spacing": 3,
+      "spurious (truth is null)": 2
+    },
+    "lines.*.sku": {
+      "other character substitution": 43,
+      "missed (null)": 25
+    }
+  },
+  "dev_noisy_share": {
+    "lines.*.description": 0.711,
+    "vendor_name": 0.5,
+    "lines.*.sku": 0.059
+  },
+  "dev": {
+    "n_cases": 464,
+    "before": {
+      "field_f1": 0.982091806462053,
+      "ece_field": 0.09179090462515117,
+      "verdict_acc": 0.8275862068965517
+    },
+    "after": {
+      "field_f1": 0.9880252440800474,
+      "ece_field": 0.09461724749815884,
+      "verdict_acc": 0.8405172413793104
+    },
+    "field_f1_ci": {
+      "before": [
+        0.978643698216368,
+        0.9847984363819527
+      ],
+      "after": [
+        0.9848375322443244,
+        0.9906575473687096
+      ]
+    },
+    "diff": {
+      "field_f1": {
+        "diff": 0.005933437617994475,
+        "lo": 0.004686406990750141,
+        "hi": 0.007325192736203257,
+        "significant": true
+      },
+      "ece_field": {
+        "diff": 0.0028263428730076617,
+        "lo": 0.0013434639229798122,
+        "hi": 0.004135481914712083,
+        "significant": true
+      },
+      "verdict_acc": {
+        "diff": 0.012931034482758674,
+        "lo": -0.0022090517241379263,
+        "hi": 0.032327586206896575,
+        "significant": false
+      }
+    },
+    "errors_before": 400,
+    "errors_after": 290,
+    "fixed": 110,
+    "newly_broken": 0,
+    "per_field": {
+      "gr_number": {
+        "before_f1": 0.9846153846153847,
+        "after_f1": 0.9846153846153847,
+        "errors_before": 13,
+        "errors_after": 13
+      },
+      "invoice_date": {
+        "before_f1": 0.9826839826839827,
+        "after_f1": 0.9826839826839827,
+        "errors_before": 16,
+        "errors_after": 16
+      },
+      "invoice_number": {
+        "before_f1": 0.9870410367170627,
+        "after_f1": 0.9870410367170627,
+        "errors_before": 12,
+        "errors_after": 12
+      },
+      "lines.*.amount": {
+        "before_f1": 0.986784140969163,
+        "after_f1": 0.986784140969163,
+        "errors_before": 30,
+        "errors_after": 30
+      },
+      "lines.*.description": {
+        "before_f1": 0.9646788990825688,
+        "after_f1": 0.9972477064220183,
+        "errors_before": 154,
+        "errors_after": 12
+      },
+      "lines.*.quantity": {
+        "before_f1": 0.9876146788990826,
+        "after_f1": 0.9876146788990826,
+        "errors_before": 54,
+        "errors_after": 54
+      },
+      "lines.*.quantity_received": {
+        "before_f1": 0.9812409812409812,
+        "after_f1": 0.9812409812409812,
+        "errors_before": 39,
+        "errors_after": 39
+      },
+      "lines.*.sku": {
+        "before_f1": 0.9827612983382513,
+        "after_f1": 0.9889734430812238,
+        "errors_before": 111,
+        "errors_after": 71
+      },
+      "lines.*.unit_price": {
+        "before_f1": 0.9857798165137615,
+        "after_f1": 0.9857798165137615,
+        "errors_before": 62,
+        "errors_after": 62
+      },
+      "po_date": {
+        "before_f1": 0.9870435806831567,
+        "after_f1": 0.9870435806831567,
+        "errors_before": 11,
+        "errors_after": 11
+      },
+      "po_number": {
+        "before_f1": 0.9836956521739131,
+        "after_f1": 0.9836956521739131,
+        "errors_before": 42,
+        "errors_after": 42
+      },
+      "receipt_date": {
+        "before_f1": 0.98698224852071,
+        "after_f1": 0.98698224852071,
+        "errors_before": 11,
+        "errors_after": 11
+      },
+      "subtotal": {
+        "before_f1": 0.9891774891774892,
+        "after_f1": 0.9891774891774892,
+        "errors_before": 10,
+        "errors_after": 10
+      },
+      "tax": {
+        "before_f1": 0.9805194805194806,
+        "after_f1": 0.9805194805194806,
+        "errors_before": 18,
+        "errors_after": 18
+      },
+      "total": {
+        "before_f1": 0.9870276367738297,
+        "after_f1": 0.9870276367738297,
+        "errors_before": 23,
+        "errors_after": 23
+      },
+      "vendor_id": {
+        "before_f1": 0.9846878680800942,
+        "after_f1": 0.9846878680800942,
+        "errors_before": 13,
+        "errors_after": 13
+      },
+      "vendor_name": {
+        "before_f1": 0.9746478873239437,
+        "after_f1": 0.9960563380281691,
+        "errors_before": 45,
+        "errors_after": 7
+      }
+    }
+  },
+  "test": {
+    "n_cases": 1036,
+    "before": {
+      "field_f1": 0.980108938819181,
+      "ece_field": 0.09110348835911422,
+      "verdict_acc": 0.8436293436293436
+    },
+    "after": {
+      "field_f1": 0.9867960315144442,
+      "ece_field": 0.09435155571863453,
+      "verdict_acc": 0.8542471042471043
+    },
+    "field_f1_ci": {
+      "before": [
+        0.9773507283832517,
+        0.9824391682118535
+      ],
+      "after": [
+        0.9843246462936915,
+        0.9890614420250987
+      ]
+    },
+    "diff": {
+      "field_f1": {
+        "diff": 0.0066870926952631304,
+        "lo": 0.00579023194177605,
+        "hi": 0.0075176569195514326,
+        "significant": true
+      },
+      "ece_field": {
+        "diff": 0.0032480673595203097,
+        "lo": 0.0017554787232764704,
+        "hi": 0.0042360463938130154,
+        "significant": true
+      },
+      "verdict_acc": {
+        "diff": 0.010617760617760652,
+        "lo": -0.0009652509652509078,
+        "hi": 0.022200772200772212,
+        "significant": false
+      }
+    },
+    "errors_before": 1038,
+    "errors_after": 763,
+    "fixed": 275,
+    "newly_broken": 0,
+    "per_field": {
+      "gr_number": {
+        "before_f1": 0.9850427350427351,
+        "after_f1": 0.9850427350427351,
+        "errors_before": 28,
+        "errors_after": 28
+      },
+      "invoice_date": {
+        "before_f1": 0.9820823244552058,
+        "after_f1": 0.9820823244552058,
+        "errors_before": 37,
+        "errors_after": 37
+      },
+      "invoice_number": {
+        "before_f1": 0.9811503141614306,
+        "after_f1": 0.9811503141614306,
+        "errors_before": 39,
+        "errors_after": 39
+      },
+      "lines.*.amount": {
+        "before_f1": 0.9798657718120806,
+        "after_f1": 0.9798657718120806,
+        "errors_before": 102,
+        "errors_after": 102
+      },
+      "lines.*.description": {
+        "before_f1": 0.9589154506881921,
+        "after_f1": 0.9945151609231088,
+        "errors_before": 397,
+        "errors_after": 53
+      },
+      "lines.*.quantity": {
+        "before_f1": 0.9852012832453689,
+        "after_f1": 0.9852012832453689,
+        "errors_before": 143,
+        "errors_after": 143
+      },
+      "lines.*.quantity_received": {
+        "before_f1": 0.9884707417881227,
+        "after_f1": 0.9884707417881227,
+        "errors_before": 53,
+        "errors_after": 53
+      },
+      "lines.*.sku": {
+        "before_f1": 0.982468443197756,
+        "after_f1": 0.9879382889200561,
+        "errors_before": 250,
+        "errors_after": 172
+      },
+      "lines.*.unit_price": {
+        "before_f1": 0.9854082583048742,
+        "after_f1": 0.9854082583048742,
+        "errors_before": 141,
+        "errors_after": 141
+      },
+      "po_date": {
+        "before_f1": 0.9818376068376068,
+        "after_f1": 0.9818376068376068,
+        "errors_before": 34,
+        "errors_after": 34
+      },
+      "po_number": {
+        "before_f1": 0.9846046186144157,
+        "after_f1": 0.9846046186144157,
+        "errors_before": 88,
+        "errors_after": 88
+      },
+      "receipt_date": {
+        "before_f1": 0.9871794871794872,
+        "after_f1": 0.9871794871794872,
+        "errors_before": 24,
+        "errors_after": 24
+      },
+      "subtotal": {
+        "before_f1": 0.9883495145631068,
+        "after_f1": 0.9883495145631068,
+        "errors_before": 24,
+        "errors_after": 24
+      },
+      "tax": {
+        "before_f1": 0.9796116504854369,
+        "after_f1": 0.9796116504854369,
+        "errors_before": 42,
+        "errors_after": 42
+      },
+      "total": {
+        "before_f1": 0.9865379730759462,
+        "after_f1": 0.9865379730759462,
+        "errors_before": 53,
+        "errors_after": 53
+      },
+      "vendor_id": {
+        "before_f1": 0.9839743589743589,
+        "after_f1": 0.9839743589743589,
+        "errors_before": 30,
+        "errors_after": 30
+      },
+      "vendor_name": {
+        "before_f1": 0.9616848515605176,
+        "after_f1": 0.9941639177873636,
+        "errors_before": 151,
+        "errors_after": 23
+      }
+    }
+  },
+  "labelled_regression": null
+}

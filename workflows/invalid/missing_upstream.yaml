@@ -1,0 +1,10 @@
+name: demo
+version: 1
+start: extract
+steps:
+  - id: extract
+    type: agent
+    agent: extractor
+    next: done
+  - id: done
+    type: complete

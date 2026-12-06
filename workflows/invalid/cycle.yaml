@@ -1,0 +1,12 @@
+name: demo
+version: 1
+start: classify
+steps:
+  - id: classify
+    type: agent
+    agent: classifier
+    next: extract
+  - id: extract
+    type: agent
+    agent: extractor
+    next: classify

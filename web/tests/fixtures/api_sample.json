@@ -1,0 +1,392 @@
+{
+  "queue": [
+    {
+      "run_id": "0f506d0b-e7fb-4117-b77a-8b599ecc1db3",
+      "created_at": "2026-12-05T11:34:02.305903+00:00",
+      "overall_confidence": 0.09898057941919863,
+      "exceptions": ["amount_match", "quantity_match", "not_duplicate"],
+      "reasons": ["exceptions: ['amount_match', 'quantity_match', 'not_duplicate']", "confidence 0.099 < 0.46"],
+      "n_documents": 3,
+      "lowest_fields": [
+        {
+          "doc_id": "C0006-invoice",
+          "field": "lines.0.sku",
+          "confidence": 0.3627059901447617
+        },
+        {
+          "doc_id": "C0006-invoice",
+          "field": "po_number",
+          "confidence": 0.7040254376098333
+        },
+        {
+          "doc_id": "C0006-invoice",
+          "field": "invoice_date",
+          "confidence": 0.7859918599220888
+        }
+      ]
+    },
+    {
+      "run_id": "1891027f-ef7a-4ef9-bc13-38032cff3222",
+      "created_at": "2026-12-05T11:34:02.298398+00:00",
+      "overall_confidence": 0.35314451553748133,
+      "exceptions": ["po_exists"],
+      "reasons": ["exceptions: ['po_exists']", "confidence 0.353 < 0.46"],
+      "n_documents": 1,
+      "lowest_fields": [
+        {
+          "doc_id": "C0001-invoice",
+          "field": "po_number",
+          "confidence": 0.3572562469727159
+        },
+        {
+          "doc_id": "C0001-invoice",
+          "field": "tax",
+          "confidence": 0.55375297685965
+        },
+        {
+          "doc_id": "C0001-invoice",
+          "field": "subtotal",
+          "confidence": 0.6477012758746266
+        }
+      ]
+    },
+    {
+      "run_id": "f606a21f-9f38-42c0-8daa-5c165c259f81",
+      "created_at": "2026-12-05T11:34:02.314473+00:00",
+      "overall_confidence": 0.3746069769154226,
+      "exceptions": ["quantity_match"],
+      "reasons": ["exceptions: ['quantity_match']", "confidence 0.375 < 0.46"],
+      "n_documents": 3,
+      "lowest_fields": [
+        {
+          "doc_id": "C0011-invoice",
+          "field": "lines.1.quantity",
+          "confidence": 0.4018812442646887
+        },
+        {
+          "doc_id": "C0011-invoice",
+          "field": "subtotal",
+          "confidence": 0.8233535846448414
+        },
+        {
+          "doc_id": "C0011-invoice",
+          "field": "lines.0.amount",
+          "confidence": 0.828952566614714
+        }
+      ]
+    }
+  ],
+  "run": {
+    "run_id": "0f506d0b-e7fb-4117-b77a-8b599ecc1db3",
+    "workflow_name": "invoice_three_way_match",
+    "spec_hash": "2f75d47ae6d245850a6fb5819957fe67cba7434fc98d538bbfb05b30a44983be",
+    "status": "awaiting_review",
+    "current_step": "human_review",
+    "outcome": null,
+    "documents": [
+      {
+        "doc_id": "C0006-goods_receipt",
+        "text": "GOODS RECEIPT NOTE\nGRN No: GRN-500006\nAgainst PO: PO-100006\nReceived On: 15/03/2026\nSKU | Qty Received\nSKU-1007 | 35\nSKU-1004 | 8\n"
+      },
+      {
+        "doc_id": "C0006-invoice",
+        "text": "TAX INVOICE\nInvoice No: INV-2026-26840-006\nDate: 15/04/Z026\nVendor: Indus Chemicals Ltd\nPO Ref: PO-1000O6\nSKU | Description | Qty | Unit Price | Amount\nSKU-1007 | Nitrile gloves (box of 100) | 35 | 747.91 | 26,176.85\nSKU-1004 | Copper cable 2.5mm (100m) | 8 | 4,931.93 | 39,455.44\nSubtotal: 65,632.29\nGST 18%: 11,813.81\nTotal (INR): 77,446.10\n"
+      },
+      {
+        "doc_id": "C0006-purchase_order",
+        "text": "PURCHASE ORDER\nPO Number: PO-100006\nPO Date: 2026-03-12\nVendor: Indus Chemicals Ltd (V009)\nSKU | Description | Qty | Unit Price\nSKU-1007 | Nitrile gloves (box of 100) | 35 | 747.91\nSKU-1004 | Copper cable 2.5mm (100m) | 8 | 4,061.95\nOrder Total (INR, excl. tax): 58,672.45\n"
+      }
+    ],
+    "data": {
+      "classifications": {
+        "C0006-goods_receipt": {
+          "doc_type": "goods_receipt",
+          "confidence": 0.9411941899766099
+        },
+        "C0006-invoice": {
+          "doc_type": "invoice",
+          "confidence": 0.9668842977353223
+        },
+        "C0006-purchase_order": {
+          "doc_type": "purchase_order",
+          "confidence": 0.9824155232026011
+        }
+      },
+      "extractions": {
+        "C0006-goods_receipt": {
+          "doc_type": "goods_receipt",
+          "fields": {
+            "gr_number": {
+              "value": "GRN-500006",
+              "confidence": 0.9493950354097977
+            },
+            "po_number": {
+              "value": "PO-100006",
+              "confidence": 0.9591949505953142
+            },
+            "receipt_date": {
+              "value": "2026-03-15",
+              "confidence": 0.8253457095234458
+            },
+            "lines.0.sku": {
+              "value": "SKU-1007",
+              "confidence": 0.955529063934351
+            },
+            "lines.0.quantity_received": {
+              "value": 35,
+              "confidence": 0.9142294547540897
+            },
+            "lines.1.sku": {
+              "value": "SKU-1004",
+              "confidence": 0.8278361553601054
+            },
+            "lines.1.quantity_received": {
+              "value": 8,
+              "confidence": 0.9745339264410396
+            }
+          }
+        },
+        "C0006-invoice": {
+          "doc_type": "invoice",
+          "fields": {
+            "invoice_number": {
+              "value": "INV-2026-26840-006",
+              "confidence": 0.9767083253804432
+            },
+            "invoice_date": {
+              "value": "2026-04-15",
+              "confidence": 0.7859918599220888
+            },
+            "vendor_name": {
+              "value": "Indus Chemicals Ltd",
+              "confidence": 0.8873494323591684
+            },
+            "po_number": {
+              "value": "PO-100006",
+              "confidence": 0.7040254376098333
+            },
+            "subtotal": {
+              "value": 65632.29,
+              "confidence": 0.9455379860977527
+            },
+            "tax": {
+              "value": 11813.81,
+              "confidence": 0.8311674068613759
+            },
+            "total": {
+              "value": 77446.1,
+              "confidence": 0.8773749866508208
+            },
+            "lines.0.sku": {
+              "value": "SKU-0007",
+              "confidence": 0.3627059901447617
+            },
+            "lines.0.description": {
+              "value": "Nitrile gloves (box of 100)",
+              "confidence": 0.972161404013986
+            },
+            "lines.0.quantity": {
+              "value": 35,
+              "confidence": 0.8223830266861378
+            },
+            "lines.0.unit_price": {
+              "value": 747.91,
+              "confidence": 0.8925601272446232
+            },
+            "lines.0.amount": {
+              "value": 26176.85,
+              "confidence": 0.8304160798634634
+            },
+            "lines.1.sku": {
+              "value": "SKU-1004",
+              "confidence": 0.9014788879379924
+            },
+            "lines.1.description": {
+              "value": "Copper cable 2.5mm (100m)",
+              "confidence": 0.8880048486489097
+            },
+            "lines.1.quantity": {
+              "value": 8,
+              "confidence": 0.9597105426358084
+            },
+            "lines.1.unit_price": {
+              "value": 4931.93,
+              "confidence": 0.9385304197947326
+            },
+            "lines.1.amount": {
+              "value": 39455.44,
+              "confidence": 0.8662092478721728
+            }
+          }
+        },
+        "C0006-purchase_order": {
+          "doc_type": "purchase_order",
+          "fields": {
+            "po_number": {
+              "value": "PO-100006",
+              "confidence": 0.8781145548831447
+            },
+            "po_date": {
+              "value": "2026-03-12",
+              "confidence": 0.9655688925548499
+            },
+            "vendor_id": {
+              "value": "V009",
+              "confidence": 0.9043156059628118
+            },
+            "vendor_name": {
+              "value": "Indus Chemicals Ltd",
+              "confidence": 0.8663754808192289
+            },
+            "total": {
+              "value": 58672.45,
+              "confidence": 0.8753342751212183
+            },
+            "lines.0.sku": {
+              "value": "SKU-1007",
+              "confidence": 0.9177928816218917
+            },
+            "lines.0.description": {
+              "value": "Nitrile gloves (box of 100)",
+              "confidence": 0.9603244774821247
+            },
+            "lines.0.quantity": {
+              "value": 35,
+              "confidence": 0.8461688301802462
+            },
+            "lines.0.unit_price": {
+              "value": 747.91,
+              "confidence": 0.8306390836299784
+            },
+            "lines.1.sku": {
+              "value": "SKU-1004",
+              "confidence": 0.8650799552655069
+            },
+            "lines.1.description": {
+              "value": "Copper cable 2.5mm (100m)",
+              "confidence": 0.9171972076064768
+            },
+            "lines.1.quantity": {
+              "value": 8,
+              "confidence": 0.841494047606171
+            },
+            "lines.1.unit_price": {
+              "value": 4061.95,
+              "confidence": 0.8909381968391046
+            }
+          }
+        }
+      },
+      "reasoning": {
+        "po_exists": {
+          "passed": true,
+          "confidence": 0.6636566022535175,
+          "evidence": "PO ref 'PO-100006' found in knowledge graph"
+        },
+        "vendor_match": {
+          "passed": true,
+          "confidence": 0.6833545487294571,
+          "evidence": "invoice vendor resolves to V009, PO vendor V009"
+        },
+        "amount_match": {
+          "passed": false,
+          "confidence": 0.8235105585045953,
+          "evidence": "invoice subtotal 65632.29 vs PO total 58672.45; total 77446.1"
+        },
+        "quantity_match": {
+          "passed": false,
+          "confidence": 0.09898057941919863,
+          "evidence": "2 invoice lines compared with goods receipt"
+        },
+        "not_duplicate": {
+          "passed": false,
+          "confidence": 0.9424471315529661,
+          "evidence": "invoice INV-2026-26840-006 already paid on 2026-04-22"
+        },
+        "exceptions": ["amount_match", "quantity_match", "not_duplicate"],
+        "overall_confidence": 0.09898057941919863
+      },
+      "decision": {
+        "auto_approve": false,
+        "reasons": ["exceptions: ['amount_match', 'quantity_match', 'not_duplicate']", "confidence 0.099 < 0.46"],
+        "overall_confidence": 0.09898057941919863,
+        "min_confidence": 0.46
+      }
+    },
+    "events": [
+      {
+        "seq": 1,
+        "step_id": "classify",
+        "kind": "agent",
+        "status": "ok",
+        "output": {
+          "doc_types": {
+            "C0006-goods_receipt": "goods_receipt",
+            "C0006-invoice": "invoice",
+            "C0006-purchase_order": "purchase_order"
+          }
+        },
+        "at": "2026-12-05T11:34:02.306147+00:00"
+      },
+      {
+        "seq": 2,
+        "step_id": "extract",
+        "kind": "agent",
+        "status": "ok",
+        "output": {
+          "fields": {
+            "C0006-goods_receipt": 7,
+            "C0006-invoice": 17,
+            "C0006-purchase_order": 13
+          }
+        },
+        "at": "2026-12-05T11:34:02.306545+00:00"
+      },
+      {
+        "seq": 3,
+        "step_id": "reason",
+        "kind": "agent",
+        "status": "ok",
+        "output": {
+          "exceptions": ["amount_match", "quantity_match", "not_duplicate"],
+          "overall_confidence": 0.099
+        },
+        "at": "2026-12-05T11:34:02.307190+00:00"
+      },
+      {
+        "seq": 4,
+        "step_id": "decide",
+        "kind": "decision",
+        "status": "ok",
+        "output": {
+          "auto_approve": false,
+          "reasons": ["exceptions: ['amount_match', 'quantity_match', 'not_duplicate']", "confidence 0.099 < 0.46"],
+          "overall_confidence": 0.09898057941919863,
+          "min_confidence": 0.46
+        },
+        "at": "2026-12-05T11:34:02.307337+00:00"
+      },
+      {
+        "seq": 5,
+        "step_id": "human_review",
+        "kind": "human_review",
+        "status": "ok",
+        "output": {
+          "queue": "low_confidence"
+        },
+        "at": "2026-12-05T11:34:02.307446+00:00"
+      }
+    ],
+    "review": null,
+    "error": null,
+    "version": 6,
+    "created_at": "2026-12-05T11:34:02.305903+00:00",
+    "updated_at": "2026-12-05T11:34:02.307452+00:00"
+  },
+  "stats": {
+    "awaiting_review": 12,
+    "completed": 8,
+    "auto_approved": 8,
+    "examples": 0
+  }
+}

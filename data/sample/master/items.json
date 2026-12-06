@@ -1,0 +1,152 @@
+[
+  {
+    "sku": "SKU-1001",
+    "description": "Hex bolt M8 (box of 100)",
+    "list_price": 450.0
+  },
+  {
+    "sku": "SKU-1002",
+    "description": "Hex nut M8 (box of 100)",
+    "list_price": 300.0
+  },
+  {
+    "sku": "SKU-1003",
+    "description": "Steel washer 8mm (box of 500)",
+    "list_price": 380.0
+  },
+  {
+    "sku": "SKU-1004",
+    "description": "Copper cable 2.5mm (100m)",
+    "list_price": 4200.0
+  },
+  {
+    "sku": "SKU-1005",
+    "description": "LED panel light 18W",
+    "list_price": 650.0
+  },
+  {
+    "sku": "SKU-1006",
+    "description": "Safety helmet",
+    "list_price": 540.0
+  },
+  {
+    "sku": "SKU-1007",
+    "description": "Nitrile gloves (box of 100)",
+    "list_price": 720.0
+  },
+  {
+    "sku": "SKU-1008",
+    "description": "A4 paper ream 75gsm",
+    "list_price": 260.0
+  },
+  {
+    "sku": "SKU-1009",
+    "description": "Ball bearing 6204",
+    "list_price": 310.0
+  },
+  {
+    "sku": "SKU-1010",
+    "description": "Hydraulic oil 20L",
+    "list_price": 3100.0
+  },
+  {
+    "sku": "SKU-1011",
+    "description": "Industrial lubricant grease 5kg",
+    "list_price": 1250.0
+  },
+  {
+    "sku": "SKU-1012",
+    "description": "Centrifugal pump 1HP",
+    "list_price": 11800.0
+  },
+  {
+    "sku": "SKU-1013",
+    "description": "Ball valve 2 inch",
+    "list_price": 1450.0
+  },
+  {
+    "sku": "SKU-1014",
+    "description": "Office chair ergonomic",
+    "list_price": 6400.0
+  },
+  {
+    "sku": "SKU-1015",
+    "description": "Laptop 14 inch business",
+    "list_price": 52000.0
+  },
+  {
+    "sku": "SKU-1016",
+    "description": "Network switch 24-port",
+    "list_price": 14500.0
+  },
+  {
+    "sku": "SKU-1017",
+    "description": "Cardboard carton 5-ply",
+    "list_price": 38.0
+  },
+  {
+    "sku": "SKU-1018",
+    "description": "Packing tape 48mm",
+    "list_price": 55.0
+  },
+  {
+    "sku": "SKU-1019",
+    "description": "Cutting tool insert set",
+    "list_price": 2100.0
+  },
+  {
+    "sku": "SKU-1020",
+    "description": "Welding rod 3.15mm (5kg)",
+    "list_price": 890.0
+  },
+  {
+    "sku": "SKU-1021",
+    "description": "Floor cleaner 5L",
+    "list_price": 410.0
+  },
+  {
+    "sku": "SKU-1022",
+    "description": "Cotton fabric roll 50m",
+    "list_price": 5200.0
+  },
+  {
+    "sku": "SKU-1023",
+    "description": "Fire extinguisher 4kg",
+    "list_price": 2300.0
+  },
+  {
+    "sku": "SKU-1024",
+    "description": "Digital multimeter",
+    "list_price": 1850.0
+  },
+  {
+    "sku": "SKU-1025",
+    "description": "Extension board 6-socket",
+    "list_price": 340.0
+  },
+  {
+    "sku": "SKU-1026",
+    "description": "Whiteboard marker (pack of 10)",
+    "list_price": 190.0
+  },
+  {
+    "sku": "SKU-1027",
+    "description": "Plastic crate 40L",
+    "list_price": 275.0
+  },
+  {
+    "sku": "SKU-1028",
+    "description": "Stainless pipe 1 inch (6m)",
+    "list_price": 3300.0
+  },
+  {
+    "sku": "SKU-1029",
+    "description": "Safety goggles",
+    "list_price": 160.0
+  },
+  {
+    "sku": "SKU-1030",
+    "description": "Toner cartridge black",
+    "list_price": 4800.0
+  }
+]

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Generated datasets
+data/*
+!data/.gitkeep
+!data/sample/
+data_eval/
+data_smoke/
+
+# Generated evaluation reports
+ci_reports/
+reports_*/
+
+# Local backups
+backup_phase*/
+*.bak
+
+# IDE and temporary files
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local archives
+*.zip

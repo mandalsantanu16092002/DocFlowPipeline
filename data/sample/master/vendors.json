@@ -1,0 +1,152 @@
+[
+  {
+    "vendor_id": "V001",
+    "name": "Acme Industrial Supplies Pvt Ltd",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V002",
+    "name": "Bharat Fasteners Ltd",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V003",
+    "name": "Crestline Packaging Co",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V004",
+    "name": "Delta Office Mart",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V005",
+    "name": "Everest Electricals",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V006",
+    "name": "Falcon Logistics Pvt Ltd",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V007",
+    "name": "Greenleaf Stationers",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V008",
+    "name": "Horizon Hardware Traders",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V009",
+    "name": "Indus Chemicals Ltd",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V010",
+    "name": "Jupiter Safety Gear",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V011",
+    "name": "Kaveri Plastics",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V012",
+    "name": "Lotus Cleaning Services",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V013",
+    "name": "Meridian Tools & Dies",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V014",
+    "name": "Nova Cables Pvt Ltd",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V015",
+    "name": "Orion Lubricants",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V016",
+    "name": "Pioneer Steel Works",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V017",
+    "name": "Quantum IT Hardware",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V018",
+    "name": "Ridge Textiles",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V019",
+    "name": "Sunrise Paper Mills",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V020",
+    "name": "Titan Bearings Ltd",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V021",
+    "name": "Umbra Lighting Co",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V022",
+    "name": "Vertex Pumps Pvt Ltd",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V023",
+    "name": "Westend Furniture",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V024",
+    "name": "Xcel Instruments",
+    "country": "IN",
+    "approved": true
+  },
+  {
+    "vendor_id": "V025",
+    "name": "Zenith Valves Ltd",
+    "country": "IN",
+    "approved": true
+  }
+]

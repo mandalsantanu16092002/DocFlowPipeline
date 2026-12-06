@@ -1,0 +1,20 @@
+name: demo
+version: 1
+start: classify
+steps:
+  - id: classify
+    type: agent
+    agent: classifier
+    tools: [kg_get_po]
+    next: extract
+  - id: extract
+    type: agent
+    agent: extractor
+    next: reason
+  - id: reason
+    type: agent
+    agent: reasoner
+    tools: [kg_get_po, record_decision]
+    next: done
+  - id: done
+    type: complete

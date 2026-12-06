@@ -1,0 +1,100 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: Python tests (incl. Postgres + Neo4j)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: docflow
+          POSTGRES_PASSWORD: docflow
+          POSTGRES_DB: docflow
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U docflow -d docflow"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+      neo4j:
+        image: neo4j:5.26-community
+        env:
+          NEO4J_AUTH: neo4j/docflow_password
+        ports: ["7687:7687"]
+        options: >-
+          --health-cmd "cypher-shell -u neo4j -p docflow_password 'RETURN 1'"
+          --health-interval 10s --health-timeout 10s --health-retries 12
+   
+    env:
+      LLM_MODE: mock
+      KG_BACKEND: json
+      RUN_PG: "1"
+      RUN_NEO4J: "1"
+      DATABASE_URL: postgresql+psycopg://docflow:docflow@localhost:5432/docflow
+      NEO4J_URI: bolt://localhost:7687
+      NEO4J_USER: neo4j
+      NEO4J_PASSWORD: docflow_password
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt && pip install -e .
+      # the Neo4j integration test loads data/master; the dataset is generated, never committed
+      - name: Generate dataset
+        run: python scripts/generate_dataset.py --n 300 --seed 42 --out data
+      - name: Compile the workflow DSL
+        run: python scripts/compile_workflow.py workflows/invoice_match.yaml
+      - name: Tests
+        run: python -m pytest -q -rs
+
+  eval-smoke:
+    name: Eval harness smoke run (mock LLM)
+    runs-on: ubuntu-latest
+    env:
+      LLM_MODE: mock
+      KG_BACKEND: json
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt && pip install -e .
+      - run: python scripts/generate_dataset.py --n 400 --seed 7 --out data_eval
+      - name: Evaluate (small bootstrap; the committed report uses 1500 cases / 1000 resamples)
+        run: python scripts/run_eval.py --data data_eval --out ci_reports --boot 100
+      - name: Error analysis before/after grounding
+        run: python scripts/error_analysis.py --data data_eval --out ci_reports/error_analysis.json --boot 100
+      - name: Fail if the report is missing
+        run: test -s ci_reports/eval_report.md && test -s ci_reports/metrics.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eval-reports
+          path: ci_reports/
+
+     web:
+    name: Reviewer console (tests + build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npm run build

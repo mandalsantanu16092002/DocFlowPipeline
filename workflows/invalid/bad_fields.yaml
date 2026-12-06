@@ -1,0 +1,17 @@
+name: demo
+version: 1
+start: classify
+defaults:
+  prompt_version: v9
+steps:
+  - id: classify
+    type: agent
+    agent: classifier
+    on_pass: done
+    next: gate
+  - id: gate
+    type: agent
+    next: done
+  - id: done
+    type: complete
+    queue: review

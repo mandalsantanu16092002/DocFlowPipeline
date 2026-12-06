@@ -1,0 +1,16 @@
+name: demo
+version: 1
+start: classify
+steps:
+  - id: classify
+    type: agent
+    agent: classifier
+    next: decide
+  - id: decide
+    type: decision
+    auto_approve_if:
+      min_confidence: 1.5
+    on_pass: done
+    on_fail: done
+  - id: done
+    type: complete

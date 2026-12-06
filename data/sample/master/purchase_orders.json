@@ -1,0 +1,6514 @@
+[
+  {
+    "po_number": "PO-100000",
+    "po_date": "2026-01-24",
+    "vendor_id": "V021",
+    "vendor_name": "Umbra Lighting Co",
+    "lines": [
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 7,
+        "unit_price": 264.59
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 35,
+        "unit_price": 623.15
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 28,
+        "unit_price": 1763.38
+      }
+    ],
+    "total": 73037.02,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100001",
+    "po_date": "2026-03-29",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 11,
+        "unit_price": 346.74
+      }
+    ],
+    "total": 3814.14,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100002",
+    "po_date": "2026-03-16",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 24,
+        "unit_price": 277.13
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 46,
+        "unit_price": 392.35
+      },
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 43,
+        "unit_price": 865.78
+      }
+    ],
+    "total": 61927.76,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100003",
+    "po_date": "2026-04-13",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 1,
+        "unit_price": 5059.1
+      },
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 3,
+        "unit_price": 1288.13
+      }
+    ],
+    "total": 8923.49,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100004",
+    "po_date": "2026-01-24",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 38,
+        "unit_price": 1831.39
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 15,
+        "unit_price": 2204.44
+      },
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 3,
+        "unit_price": 6406.1
+      }
+    ],
+    "total": 121877.72,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100006",
+    "po_date": "2026-06-03",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 49,
+        "unit_price": 628.0
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 9,
+        "unit_price": 12293.82
+      }
+    ],
+    "total": 141416.38,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100007",
+    "po_date": "2026-01-19",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 10,
+        "unit_price": 247.64
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 16,
+        "unit_price": 199.19
+      },
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 40,
+        "unit_price": 745.18
+      }
+    ],
+    "total": 35470.64,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100008",
+    "po_date": "2026-02-24",
+    "vendor_id": "V008",
+    "vendor_name": "Horizon Hardware Traders",
+    "lines": [
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 6,
+        "unit_price": 14038.67
+      }
+    ],
+    "total": 84232.02,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100009",
+    "po_date": "2026-03-27",
+    "vendor_id": "V022",
+    "vendor_name": "Vertex Pumps Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 18,
+        "unit_price": 36.79
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 38,
+        "unit_price": 407.37
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 8,
+        "unit_price": 54439.09
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 31,
+        "unit_price": 4727.02
+      }
+    ],
+    "total": 598192.62,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100010",
+    "po_date": "2026-04-14",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 17,
+        "unit_price": 1227.91
+      }
+    ],
+    "total": 20874.47,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100012",
+    "po_date": "2026-04-19",
+    "vendor_id": "V008",
+    "vendor_name": "Horizon Hardware Traders",
+    "lines": [
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 30,
+        "unit_price": 322.44
+      },
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 9,
+        "unit_price": 5022.15
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 29,
+        "unit_price": 470.04
+      },
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 38,
+        "unit_price": 156.79
+      }
+    ],
+    "total": 74461.73,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100013",
+    "po_date": "2026-02-28",
+    "vendor_id": "V010",
+    "vendor_name": "Jupiter Safety Gear",
+    "lines": [
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 44,
+        "unit_price": 318.63
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 4,
+        "unit_price": 468.48
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 48,
+        "unit_price": 2099.31
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 19,
+        "unit_price": 3390.99
+      }
+    ],
+    "total": 181089.33,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100014",
+    "po_date": "2026-02-03",
+    "vendor_id": "V021",
+    "vendor_name": "Umbra Lighting Co",
+    "lines": [
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 19,
+        "unit_price": 373.42
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 27,
+        "unit_price": 4644.31
+      }
+    ],
+    "total": 132491.35,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100015",
+    "po_date": "2026-06-13",
+    "vendor_id": "V011",
+    "vendor_name": "Kaveri Plastics",
+    "lines": [
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 6,
+        "unit_price": 3395.93
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 1,
+        "unit_price": 185.52
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 8,
+        "unit_price": 54.75
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 5,
+        "unit_price": 11899.78
+      }
+    ],
+    "total": 80498.0,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100016",
+    "po_date": "2026-01-05",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 46,
+        "unit_price": 525.43
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 36,
+        "unit_price": 671.67
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 23,
+        "unit_price": 1387.95
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 48,
+        "unit_price": 52.48
+      }
+    ],
+    "total": 82791.79,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100017",
+    "po_date": "2026-03-21",
+    "vendor_id": "V011",
+    "vendor_name": "Kaveri Plastics",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 6,
+        "unit_price": 273.26
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 7,
+        "unit_price": 2240.96
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 38,
+        "unit_price": 4752.22
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 2,
+        "unit_price": 11677.0
+      }
+    ],
+    "total": 221264.64,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100018",
+    "po_date": "2026-06-17",
+    "vendor_id": "V012",
+    "vendor_name": "Lotus Cleaning Services",
+    "lines": [
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 10,
+        "unit_price": 253.66
+      },
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 12,
+        "unit_price": 4243.01
+      }
+    ],
+    "total": 53452.72,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100019",
+    "po_date": "2026-01-15",
+    "vendor_id": "V021",
+    "vendor_name": "Umbra Lighting Co",
+    "lines": [
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 20,
+        "unit_price": 391.26
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 10,
+        "unit_price": 13856.45
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 9,
+        "unit_price": 49785.79
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 30,
+        "unit_price": 408.03
+      }
+    ],
+    "total": 606702.71,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100020",
+    "po_date": "2026-03-29",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 2,
+        "unit_price": 53617.03
+      }
+    ],
+    "total": 107234.06,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100021",
+    "po_date": "2026-01-20",
+    "vendor_id": "V003",
+    "vendor_name": "Crestline Packaging Co",
+    "lines": [
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 1,
+        "unit_price": 11924.01
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 44,
+        "unit_price": 1442.74
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 24,
+        "unit_price": 2073.12
+      }
+    ],
+    "total": 125159.45,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100022",
+    "po_date": "2026-05-27",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 50,
+        "unit_price": 4602.94
+      }
+    ],
+    "total": 230147.0,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100023",
+    "po_date": "2026-06-14",
+    "vendor_id": "V024",
+    "vendor_name": "Xcel Instruments",
+    "lines": [
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 22,
+        "unit_price": 4696.59
+      }
+    ],
+    "total": 103324.98,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100024",
+    "po_date": "2026-02-14",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 38,
+        "unit_price": 57.09
+      }
+    ],
+    "total": 2169.42,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100025",
+    "po_date": "2026-04-17",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 16,
+        "unit_price": 558.86
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 20,
+        "unit_price": 352.16
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 10,
+        "unit_price": 56.68
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 1,
+        "unit_price": 14590.46
+      }
+    ],
+    "total": 31142.22,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100027",
+    "po_date": "2026-05-08",
+    "vendor_id": "V008",
+    "vendor_name": "Horizon Hardware Traders",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 30,
+        "unit_price": 341.14
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 23,
+        "unit_price": 3040.61
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 24,
+        "unit_price": 1451.86
+      }
+    ],
+    "total": 115012.87,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100028",
+    "po_date": "2026-05-06",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 15,
+        "unit_price": 3062.75
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 16,
+        "unit_price": 649.95
+      },
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 42,
+        "unit_price": 751.93
+      },
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 22,
+        "unit_price": 1219.67
+      }
+    ],
+    "total": 114754.25,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100029",
+    "po_date": "2026-03-31",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 6,
+        "unit_price": 308.11
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 2,
+        "unit_price": 12125.25
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 16,
+        "unit_price": 3204.26
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 48,
+        "unit_price": 277.42
+      }
+    ],
+    "total": 90683.48,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100030",
+    "po_date": "2026-03-12",
+    "vendor_id": "V023",
+    "vendor_name": "Westend Furniture",
+    "lines": [
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 44,
+        "unit_price": 3404.01
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 9,
+        "unit_price": 39.76
+      },
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 27,
+        "unit_price": 166.7
+      }
+    ],
+    "total": 154635.18,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100031",
+    "po_date": "2026-06-27",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 33,
+        "unit_price": 1486.22
+      }
+    ],
+    "total": 49045.26,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100032",
+    "po_date": "2026-01-26",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 37,
+        "unit_price": 56.94
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 22,
+        "unit_price": 2182.77
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 49,
+        "unit_price": 620.65
+      }
+    ],
+    "total": 80539.57,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100034",
+    "po_date": "2026-06-15",
+    "vendor_id": "V022",
+    "vendor_name": "Vertex Pumps Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 5,
+        "unit_price": 436.4
+      }
+    ],
+    "total": 2182.0,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100035",
+    "po_date": "2026-06-15",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 10,
+        "unit_price": 295.57
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 10,
+        "unit_price": 52608.28
+      }
+    ],
+    "total": 529038.5,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100036",
+    "po_date": "2026-05-20",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 46,
+        "unit_price": 1429.57
+      }
+    ],
+    "total": 65760.22,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100037",
+    "po_date": "2026-01-15",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 11,
+        "unit_price": 326.4
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 43,
+        "unit_price": 2045.64
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 35,
+        "unit_price": 268.22
+      }
+    ],
+    "total": 100940.62,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100038",
+    "po_date": "2026-01-24",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 32,
+        "unit_price": 276.16
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 12,
+        "unit_price": 189.82
+      }
+    ],
+    "total": 11114.96,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100039",
+    "po_date": "2026-03-28",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 7,
+        "unit_price": 11901.5
+      }
+    ],
+    "total": 83310.5,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100040",
+    "po_date": "2026-05-26",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 1,
+        "unit_price": 564.23
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 37,
+        "unit_price": 1829.95
+      }
+    ],
+    "total": 68272.38,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100041",
+    "po_date": "2026-01-18",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 14,
+        "unit_price": 302.24
+      }
+    ],
+    "total": 4231.36,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100042",
+    "po_date": "2026-03-23",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 5,
+        "unit_price": 556.16
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 1,
+        "unit_price": 50933.52
+      }
+    ],
+    "total": 53714.32,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100043",
+    "po_date": "2026-03-14",
+    "vendor_id": "V020",
+    "vendor_name": "Titan Bearings Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 14,
+        "unit_price": 565.62
+      },
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 27,
+        "unit_price": 305.92
+      },
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 47,
+        "unit_price": 4378.74
+      },
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 35,
+        "unit_price": 1220.66
+      }
+    ],
+    "total": 264702.4,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100044",
+    "po_date": "2026-01-21",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 39,
+        "unit_price": 274.46
+      },
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 2,
+        "unit_price": 4953.38
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 11,
+        "unit_price": 415.67
+      }
+    ],
+    "total": 25183.07,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100045",
+    "po_date": "2026-04-16",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 18,
+        "unit_price": 301.93
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 10,
+        "unit_price": 317.82
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 2,
+        "unit_price": 49845.68
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 23,
+        "unit_price": 268.01
+      }
+    ],
+    "total": 114468.53,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100047",
+    "po_date": "2026-05-27",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 4,
+        "unit_price": 1401.12
+      }
+    ],
+    "total": 5604.48,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100048",
+    "po_date": "2026-06-23",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 28,
+        "unit_price": 2390.96
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 23,
+        "unit_price": 408.32
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 14,
+        "unit_price": 308.97
+      }
+    ],
+    "total": 80663.82,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100049",
+    "po_date": "2026-02-08",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 18,
+        "unit_price": 400.21
+      },
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 46,
+        "unit_price": 1306.52
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 42,
+        "unit_price": 3233.6
+      }
+    ],
+    "total": 203114.9,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100050",
+    "po_date": "2026-05-02",
+    "vendor_id": "V010",
+    "vendor_name": "Jupiter Safety Gear",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 46,
+        "unit_price": 1521.74
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 13,
+        "unit_price": 1820.99
+      },
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 46,
+        "unit_price": 291.67
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 35,
+        "unit_price": 2129.05
+      }
+    ],
+    "total": 181606.48,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100052",
+    "po_date": "2026-05-20",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 21,
+        "unit_price": 380.97
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 12,
+        "unit_price": 190.39
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 33,
+        "unit_price": 2221.66
+      }
+    ],
+    "total": 83599.83,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100054",
+    "po_date": "2026-05-18",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 6,
+        "unit_price": 1306.03
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 11,
+        "unit_price": 39.79
+      }
+    ],
+    "total": 8273.87,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100055",
+    "po_date": "2026-04-26",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 17,
+        "unit_price": 301.74
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 37,
+        "unit_price": 392.22
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 17,
+        "unit_price": 535.01
+      }
+    ],
+    "total": 28736.89,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100056",
+    "po_date": "2026-06-25",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 9,
+        "unit_price": 11335.24
+      }
+    ],
+    "total": 102017.16,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100057",
+    "po_date": "2026-05-27",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 27,
+        "unit_price": 685.62
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 3,
+        "unit_price": 2021.86
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 38,
+        "unit_price": 521.7
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 41,
+        "unit_price": 410.52
+      }
+    ],
+    "total": 61233.24,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100058",
+    "po_date": "2026-06-25",
+    "vendor_id": "V007",
+    "vendor_name": "Greenleaf Stationers",
+    "lines": [
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 27,
+        "unit_price": 3333.28
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 10,
+        "unit_price": 14964.66
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 12,
+        "unit_price": 546.65
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 33,
+        "unit_price": 253.88
+      }
+    ],
+    "total": 254583.0,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100059",
+    "po_date": "2026-01-01",
+    "vendor_id": "V020",
+    "vendor_name": "Titan Bearings Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 35,
+        "unit_price": 160.05
+      },
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 8,
+        "unit_price": 853.79
+      },
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 43,
+        "unit_price": 288.91
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 39,
+        "unit_price": 190.75
+      }
+    ],
+    "total": 32294.45,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100060",
+    "po_date": "2026-03-01",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 3,
+        "unit_price": 6242.89
+      }
+    ],
+    "total": 18728.67,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100061",
+    "po_date": "2026-04-13",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 3,
+        "unit_price": 909.98
+      }
+    ],
+    "total": 2729.94,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100062",
+    "po_date": "2026-04-14",
+    "vendor_id": "V020",
+    "vendor_name": "Titan Bearings Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 11,
+        "unit_price": 249.26
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 18,
+        "unit_price": 421.47
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 23,
+        "unit_price": 457.63
+      }
+    ],
+    "total": 20853.81,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100063",
+    "po_date": "2026-05-10",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 7,
+        "unit_price": 52389.51
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 17,
+        "unit_price": 4644.02
+      }
+    ],
+    "total": 445674.91,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100064",
+    "po_date": "2026-04-16",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 31,
+        "unit_price": 153.86
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 5,
+        "unit_price": 2075.36
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 15,
+        "unit_price": 3358.38
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 15,
+        "unit_price": 463.51
+      }
+    ],
+    "total": 72474.81,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100065",
+    "po_date": "2026-02-22",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 4,
+        "unit_price": 14115.55
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 16,
+        "unit_price": 1918.96
+      }
+    ],
+    "total": 87165.56,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100066",
+    "po_date": "2026-05-19",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 9,
+        "unit_price": 324.84
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 28,
+        "unit_price": 2095.45
+      }
+    ],
+    "total": 61596.16,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100067",
+    "po_date": "2026-02-17",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 7,
+        "unit_price": 1424.69
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 40,
+        "unit_price": 2175.99
+      }
+    ],
+    "total": 97012.43,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100068",
+    "po_date": "2026-01-18",
+    "vendor_id": "V008",
+    "vendor_name": "Horizon Hardware Traders",
+    "lines": [
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 40,
+        "unit_price": 422.61
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 44,
+        "unit_price": 254.07
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 42,
+        "unit_price": 38.92
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 18,
+        "unit_price": 337.04
+      }
+    ],
+    "total": 35784.84,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100069",
+    "po_date": "2026-04-23",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 18,
+        "unit_price": 2983.76
+      }
+    ],
+    "total": 53707.68,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100070",
+    "po_date": "2026-02-19",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 50,
+        "unit_price": 296.77
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 35,
+        "unit_price": 309.07
+      }
+    ],
+    "total": 25655.95,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100071",
+    "po_date": "2026-05-02",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 43,
+        "unit_price": 39.83
+      }
+    ],
+    "total": 1712.69,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100072",
+    "po_date": "2026-01-28",
+    "vendor_id": "V007",
+    "vendor_name": "Greenleaf Stationers",
+    "lines": [
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 12,
+        "unit_price": 2112.27
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 36,
+        "unit_price": 406.52
+      }
+    ],
+    "total": 39981.96,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100073",
+    "po_date": "2026-03-25",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 29,
+        "unit_price": 57.38
+      },
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 21,
+        "unit_price": 894.46
+      }
+    ],
+    "total": 20447.68,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100074",
+    "po_date": "2026-06-02",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 3,
+        "unit_price": 1939.35
+      }
+    ],
+    "total": 5818.05,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100075",
+    "po_date": "2026-01-20",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 10,
+        "unit_price": 11504.83
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 17,
+        "unit_price": 670.22
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 6,
+        "unit_price": 312.19
+      },
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 37,
+        "unit_price": 166.69
+      }
+    ],
+    "total": 134482.71,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100076",
+    "po_date": "2026-06-17",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 50,
+        "unit_price": 3209.82
+      }
+    ],
+    "total": 160491.0,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100077",
+    "po_date": "2026-06-02",
+    "vendor_id": "V023",
+    "vendor_name": "Westend Furniture",
+    "lines": [
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 7,
+        "unit_price": 5444.94
+      }
+    ],
+    "total": 38114.58,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100078",
+    "po_date": "2026-03-26",
+    "vendor_id": "V011",
+    "vendor_name": "Kaveri Plastics",
+    "lines": [
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 10,
+        "unit_price": 6177.76
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 20,
+        "unit_price": 270.65
+      }
+    ],
+    "total": 67190.6,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100079",
+    "po_date": "2026-03-23",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 36,
+        "unit_price": 1254.12
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 47,
+        "unit_price": 365.5
+      }
+    ],
+    "total": 62326.82,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100080",
+    "po_date": "2026-03-01",
+    "vendor_id": "V007",
+    "vendor_name": "Greenleaf Stationers",
+    "lines": [
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 40,
+        "unit_price": 455.26
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 39,
+        "unit_price": 342.28
+      }
+    ],
+    "total": 31559.32,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100081",
+    "po_date": "2026-02-21",
+    "vendor_id": "V012",
+    "vendor_name": "Lotus Cleaning Services",
+    "lines": [
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 4,
+        "unit_price": 13821.73
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 49,
+        "unit_price": 680.47
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 18,
+        "unit_price": 564.31
+      },
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 15,
+        "unit_price": 737.45
+      }
+    ],
+    "total": 109849.28,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100082",
+    "po_date": "2026-01-11",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 7,
+        "unit_price": 37.82
+      }
+    ],
+    "total": 264.74,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100083",
+    "po_date": "2026-05-30",
+    "vendor_id": "V010",
+    "vendor_name": "Jupiter Safety Gear",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 8,
+        "unit_price": 49870.29
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 33,
+        "unit_price": 264.36
+      }
+    ],
+    "total": 407686.2,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100084",
+    "po_date": "2026-03-18",
+    "vendor_id": "V022",
+    "vendor_name": "Vertex Pumps Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 35,
+        "unit_price": 675.74
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 30,
+        "unit_price": 421.64
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 7,
+        "unit_price": 54224.51
+      },
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 4,
+        "unit_price": 165.36
+      }
+    ],
+    "total": 416533.11,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100085",
+    "po_date": "2026-04-23",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 49,
+        "unit_price": 288.57
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 7,
+        "unit_price": 14120.02
+      }
+    ],
+    "total": 112980.07,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100086",
+    "po_date": "2026-04-22",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 49,
+        "unit_price": 1511.26
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 4,
+        "unit_price": 14325.71
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 46,
+        "unit_price": 3065.92
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 17,
+        "unit_price": 1784.35
+      }
+    ],
+    "total": 302720.85,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100087",
+    "po_date": "2026-06-22",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 42,
+        "unit_price": 191.6
+      },
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 30,
+        "unit_price": 4314.72
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 48,
+        "unit_price": 302.0
+      }
+    ],
+    "total": 151984.8,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100088",
+    "po_date": "2026-02-05",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 46,
+        "unit_price": 392.25
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 46,
+        "unit_price": 56.5
+      }
+    ],
+    "total": 20642.5,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100089",
+    "po_date": "2026-03-16",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 9,
+        "unit_price": 53713.71
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 8,
+        "unit_price": 14804.25
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 44,
+        "unit_price": 39.24
+      }
+    ],
+    "total": 603583.95,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100090",
+    "po_date": "2026-03-29",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 34,
+        "unit_price": 440.16
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 50,
+        "unit_price": 649.02
+      }
+    ],
+    "total": 47416.44,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100091",
+    "po_date": "2026-04-24",
+    "vendor_id": "V003",
+    "vendor_name": "Crestline Packaging Co",
+    "lines": [
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 31,
+        "unit_price": 4727.14
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 45,
+        "unit_price": 443.82
+      }
+    ],
+    "total": 166513.24,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100092",
+    "po_date": "2026-01-29",
+    "vendor_id": "V023",
+    "vendor_name": "Westend Furniture",
+    "lines": [
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 14,
+        "unit_price": 2985.37
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 6,
+        "unit_price": 645.11
+      }
+    ],
+    "total": 45665.84,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100093",
+    "po_date": "2026-01-22",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 1,
+        "unit_price": 5441.17
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 32,
+        "unit_price": 56.55
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 4,
+        "unit_price": 559.42
+      }
+    ],
+    "total": 9488.45,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100094",
+    "po_date": "2026-04-10",
+    "vendor_id": "V024",
+    "vendor_name": "Xcel Instruments",
+    "lines": [
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 4,
+        "unit_price": 14644.74
+      },
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 50,
+        "unit_price": 164.91
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 22,
+        "unit_price": 392.63
+      }
+    ],
+    "total": 75462.32,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100095",
+    "po_date": "2026-06-21",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 5,
+        "unit_price": 13805.56
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 39,
+        "unit_price": 2193.01
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 1,
+        "unit_price": 12025.01
+      }
+    ],
+    "total": 166580.2,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100096",
+    "po_date": "2026-06-11",
+    "vendor_id": "V008",
+    "vendor_name": "Horizon Hardware Traders",
+    "lines": [
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 49,
+        "unit_price": 369.95
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 14,
+        "unit_price": 4972.52
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 11,
+        "unit_price": 286.44
+      }
+    ],
+    "total": 90893.67,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100097",
+    "po_date": "2026-06-14",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 48,
+        "unit_price": 874.58
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 45,
+        "unit_price": 1762.56
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 4,
+        "unit_price": 278.89
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 12,
+        "unit_price": 55.72
+      }
+    ],
+    "total": 123079.24,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100099",
+    "po_date": "2026-02-01",
+    "vendor_id": "V012",
+    "vendor_name": "Lotus Cleaning Services",
+    "lines": [
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 27,
+        "unit_price": 429.69
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 20,
+        "unit_price": 197.39
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 14,
+        "unit_price": 629.4
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 48,
+        "unit_price": 2097.65
+      }
+    ],
+    "total": 125048.23,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100100",
+    "po_date": "2026-01-12",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 47,
+        "unit_price": 334.06
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 10,
+        "unit_price": 52855.41
+      },
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 7,
+        "unit_price": 5141.36
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 26,
+        "unit_price": 639.53
+      }
+    ],
+    "total": 596872.22,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100102",
+    "po_date": "2026-01-04",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 19,
+        "unit_price": 464.5
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 26,
+        "unit_price": 355.16
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 38,
+        "unit_price": 3179.92
+      }
+    ],
+    "total": 138896.62,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100103",
+    "po_date": "2026-04-13",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 3,
+        "unit_price": 537.96
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 5,
+        "unit_price": 314.3
+      },
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 44,
+        "unit_price": 737.98
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 25,
+        "unit_price": 37.41
+      }
+    ],
+    "total": 36591.75,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100104",
+    "po_date": "2026-01-20",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 39,
+        "unit_price": 264.01
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 19,
+        "unit_price": 519.7
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 48,
+        "unit_price": 445.09
+      }
+    ],
+    "total": 41535.01,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100105",
+    "po_date": "2026-02-21",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 39,
+        "unit_price": 2186.07
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 50,
+        "unit_price": 3061.99
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 4,
+        "unit_price": 54229.87
+      },
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 24,
+        "unit_price": 312.26
+      }
+    ],
+    "total": 462769.95,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100106",
+    "po_date": "2026-02-24",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 13,
+        "unit_price": 1265.58
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 35,
+        "unit_price": 54.42
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 28,
+        "unit_price": 394.45
+      }
+    ],
+    "total": 29401.84,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100107",
+    "po_date": "2026-05-26",
+    "vendor_id": "V012",
+    "vendor_name": "Lotus Cleaning Services",
+    "lines": [
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 10,
+        "unit_price": 6399.73
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 7,
+        "unit_price": 3165.88
+      }
+    ],
+    "total": 86158.46,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100108",
+    "po_date": "2026-06-30",
+    "vendor_id": "V021",
+    "vendor_name": "Umbra Lighting Co",
+    "lines": [
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 38,
+        "unit_price": 447.7
+      },
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 33,
+        "unit_price": 902.51
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 15,
+        "unit_price": 4801.64
+      }
+    ],
+    "total": 118820.03,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100109",
+    "po_date": "2026-05-21",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 7,
+        "unit_price": 5143.35
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 9,
+        "unit_price": 14828.79
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 5,
+        "unit_price": 12031.72
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 13,
+        "unit_price": 346.84
+      }
+    ],
+    "total": 234130.08,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100110",
+    "po_date": "2026-02-07",
+    "vendor_id": "V015",
+    "vendor_name": "Orion Lubricants",
+    "lines": [
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 1,
+        "unit_price": 1824.51
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 37,
+        "unit_price": 393.68
+      }
+    ],
+    "total": 16390.67,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100111",
+    "po_date": "2026-03-19",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 16,
+        "unit_price": 4156.59
+      }
+    ],
+    "total": 66505.44,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100112",
+    "po_date": "2026-06-01",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 15,
+        "unit_price": 390.44
+      },
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 10,
+        "unit_price": 5453.42
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 31,
+        "unit_price": 4691.39
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 48,
+        "unit_price": 36.46
+      }
+    ],
+    "total": 207573.97,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100113",
+    "po_date": "2026-05-16",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 36,
+        "unit_price": 1496.03
+      }
+    ],
+    "total": 53857.08,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100115",
+    "po_date": "2026-06-22",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 29,
+        "unit_price": 931.35
+      }
+    ],
+    "total": 27009.15,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100116",
+    "po_date": "2026-03-17",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 50,
+        "unit_price": 284.84
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 19,
+        "unit_price": 53.9
+      }
+    ],
+    "total": 15266.1,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100117",
+    "po_date": "2026-05-12",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 26,
+        "unit_price": 157.67
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 7,
+        "unit_price": 1837.2
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 13,
+        "unit_price": 517.58
+      }
+    ],
+    "total": 23688.36,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100118",
+    "po_date": "2026-04-12",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 3,
+        "unit_price": 5123.94
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 28,
+        "unit_price": 261.41
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 4,
+        "unit_price": 49975.46
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 19,
+        "unit_price": 515.17
+      }
+    ],
+    "total": 232381.37,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100119",
+    "po_date": "2026-06-25",
+    "vendor_id": "V023",
+    "vendor_name": "Westend Furniture",
+    "lines": [
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 25,
+        "unit_price": 36.6
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 7,
+        "unit_price": 1904.15
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 9,
+        "unit_price": 4634.66
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 33,
+        "unit_price": 261.63
+      }
+    ],
+    "total": 64589.78,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100120",
+    "po_date": "2026-03-09",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 12,
+        "unit_price": 1803.65
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 50,
+        "unit_price": 36.54
+      }
+    ],
+    "total": 23470.8,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100121",
+    "po_date": "2026-04-25",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 14,
+        "unit_price": 1260.21
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 49,
+        "unit_price": 306.76
+      }
+    ],
+    "total": 32674.18,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100122",
+    "po_date": "2026-04-20",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 44,
+        "unit_price": 277.97
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 5,
+        "unit_price": 1398.31
+      }
+    ],
+    "total": 19222.23,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100123",
+    "po_date": "2026-03-28",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 1,
+        "unit_price": 669.01
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 1,
+        "unit_price": 428.76
+      },
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 7,
+        "unit_price": 893.77
+      }
+    ],
+    "total": 7354.16,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100125",
+    "po_date": "2026-02-27",
+    "vendor_id": "V022",
+    "vendor_name": "Vertex Pumps Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 3,
+        "unit_price": 15211.61
+      }
+    ],
+    "total": 45634.83,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100126",
+    "po_date": "2026-04-04",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 8,
+        "unit_price": 14717.92
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 9,
+        "unit_price": 323.63
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 37,
+        "unit_price": 339.6
+      }
+    ],
+    "total": 133221.23,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100127",
+    "po_date": "2026-02-10",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 36,
+        "unit_price": 2186.83
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 7,
+        "unit_price": 269.24
+      }
+    ],
+    "total": 80610.56,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100128",
+    "po_date": "2026-03-13",
+    "vendor_id": "V024",
+    "vendor_name": "Xcel Instruments",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 22,
+        "unit_price": 325.19
+      },
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 6,
+        "unit_price": 6717.72
+      },
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 32,
+        "unit_price": 699.31
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 48,
+        "unit_price": 1446.55
+      }
+    ],
+    "total": 139272.82,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100129",
+    "po_date": "2026-03-04",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 15,
+        "unit_price": 326.12
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 50,
+        "unit_price": 1812.3
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 2,
+        "unit_price": 14286.86
+      }
+    ],
+    "total": 124080.52,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100130",
+    "po_date": "2026-04-04",
+    "vendor_id": "V011",
+    "vendor_name": "Kaveri Plastics",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 30,
+        "unit_price": 345.28
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 33,
+        "unit_price": 2977.75
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 9,
+        "unit_price": 2235.32
+      }
+    ],
+    "total": 128742.03,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100131",
+    "po_date": "2026-03-09",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 9,
+        "unit_price": 14431.33
+      }
+    ],
+    "total": 129881.97,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100132",
+    "po_date": "2026-04-19",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 25,
+        "unit_price": 419.51
+      }
+    ],
+    "total": 10487.75,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100133",
+    "po_date": "2026-05-17",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 18,
+        "unit_price": 2045.14
+      }
+    ],
+    "total": 36812.52,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100134",
+    "po_date": "2026-06-29",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 12,
+        "unit_price": 4201.36
+      }
+    ],
+    "total": 50416.32,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100135",
+    "po_date": "2026-06-02",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 5,
+        "unit_price": 299.79
+      },
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 49,
+        "unit_price": 165.65
+      }
+    ],
+    "total": 9615.8,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100137",
+    "po_date": "2026-05-01",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 18,
+        "unit_price": 2365.54
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 43,
+        "unit_price": 3234.97
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 26,
+        "unit_price": 181.8
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 42,
+        "unit_price": 648.94
+      }
+    ],
+    "total": 213665.71,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100138",
+    "po_date": "2026-03-01",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 47,
+        "unit_price": 367.05
+      },
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 7,
+        "unit_price": 304.96
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 32,
+        "unit_price": 469.54
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 31,
+        "unit_price": 3241.81
+      }
+    ],
+    "total": 134907.46,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100139",
+    "po_date": "2026-01-08",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 6,
+        "unit_price": 52553.97
+      }
+    ],
+    "total": 315323.82,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100140",
+    "po_date": "2026-03-09",
+    "vendor_id": "V007",
+    "vendor_name": "Greenleaf Stationers",
+    "lines": [
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 3,
+        "unit_price": 55.23
+      },
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 23,
+        "unit_price": 313.12
+      },
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 10,
+        "unit_price": 5332.33
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 22,
+        "unit_price": 3231.04
+      }
+    ],
+    "total": 131773.63,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100141",
+    "po_date": "2026-04-08",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 28,
+        "unit_price": 3323.96
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 37,
+        "unit_price": 56.48
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 5,
+        "unit_price": 50245.25
+      }
+    ],
+    "total": 346386.89,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100142",
+    "po_date": "2026-01-12",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 9,
+        "unit_price": 11494.89
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 19,
+        "unit_price": 625.24
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 22,
+        "unit_price": 1463.26
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 40,
+        "unit_price": 2209.79
+      }
+    ],
+    "total": 235916.89,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100143",
+    "po_date": "2026-01-25",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 7,
+        "unit_price": 5106.63
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 12,
+        "unit_price": 410.36
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 10,
+        "unit_price": 50852.36
+      }
+    ],
+    "total": 549194.33,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100144",
+    "po_date": "2026-03-30",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 5,
+        "unit_price": 6448.09
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 40,
+        "unit_price": 37.29
+      }
+    ],
+    "total": 33732.05,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100145",
+    "po_date": "2026-02-19",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 3,
+        "unit_price": 470.69
+      },
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 35,
+        "unit_price": 893.37
+      }
+    ],
+    "total": 32680.02,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100146",
+    "po_date": "2026-01-20",
+    "vendor_id": "V010",
+    "vendor_name": "Jupiter Safety Gear",
+    "lines": [
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 3,
+        "unit_price": 15214.96
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 47,
+        "unit_price": 315.23
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 23,
+        "unit_price": 391.54
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 48,
+        "unit_price": 3396.8
+      }
+    ],
+    "total": 232512.51,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100147",
+    "po_date": "2026-03-04",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 43,
+        "unit_price": 744.31
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 41,
+        "unit_price": 262.23
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 41,
+        "unit_price": 55.7
+      }
+    ],
+    "total": 45040.46,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100151",
+    "po_date": "2026-06-07",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 24,
+        "unit_price": 559.19
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 50,
+        "unit_price": 457.65
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 47,
+        "unit_price": 3274.95
+      }
+    ],
+    "total": 190225.71,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100152",
+    "po_date": "2026-01-12",
+    "vendor_id": "V011",
+    "vendor_name": "Kaveri Plastics",
+    "lines": [
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 1,
+        "unit_price": 4851.25
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 3,
+        "unit_price": 314.56
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 42,
+        "unit_price": 37.92
+      }
+    ],
+    "total": 7387.57,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100153",
+    "po_date": "2026-02-09",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 1,
+        "unit_price": 11933.25
+      }
+    ],
+    "total": 11933.25,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100154",
+    "po_date": "2026-06-20",
+    "vendor_id": "V024",
+    "vendor_name": "Xcel Instruments",
+    "lines": [
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 38,
+        "unit_price": 163.55
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 24,
+        "unit_price": 2303.76
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 43,
+        "unit_price": 534.77
+      }
+    ],
+    "total": 84500.25,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100155",
+    "po_date": "2026-01-31",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 18,
+        "unit_price": 3118.77
+      }
+    ],
+    "total": 56137.86,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100157",
+    "po_date": "2026-04-23",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 4,
+        "unit_price": 6254.59
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 13,
+        "unit_price": 251.6
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 19,
+        "unit_price": 268.38
+      }
+    ],
+    "total": 33388.38,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100158",
+    "po_date": "2026-06-29",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 23,
+        "unit_price": 2333.58
+      },
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 5,
+        "unit_price": 6212.77
+      }
+    ],
+    "total": 84736.19,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100159",
+    "po_date": "2026-01-09",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 6,
+        "unit_price": 51335.87
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 25,
+        "unit_price": 2133.24
+      }
+    ],
+    "total": 361346.22,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100160",
+    "po_date": "2026-03-01",
+    "vendor_id": "V015",
+    "vendor_name": "Orion Lubricants",
+    "lines": [
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 16,
+        "unit_price": 1804.23
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 24,
+        "unit_price": 1464.64
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 8,
+        "unit_price": 14758.91
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 20,
+        "unit_price": 262.35
+      }
+    ],
+    "total": 187337.32,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100161",
+    "po_date": "2026-03-03",
+    "vendor_id": "V007",
+    "vendor_name": "Greenleaf Stationers",
+    "lines": [
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 14,
+        "unit_price": 382.95
+      },
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 30,
+        "unit_price": 155.92
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 39,
+        "unit_price": 447.46
+      }
+    ],
+    "total": 27489.84,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100162",
+    "po_date": "2026-05-01",
+    "vendor_id": "V003",
+    "vendor_name": "Crestline Packaging Co",
+    "lines": [
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 7,
+        "unit_price": 5390.87
+      }
+    ],
+    "total": 37736.09,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100163",
+    "po_date": "2026-02-27",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 15,
+        "unit_price": 1226.16
+      }
+    ],
+    "total": 18392.4,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100164",
+    "po_date": "2026-05-14",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 5,
+        "unit_price": 400.63
+      },
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 35,
+        "unit_price": 4345.57
+      },
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 35,
+        "unit_price": 1296.58
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 4,
+        "unit_price": 37.8
+      }
+    ],
+    "total": 199629.6,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100167",
+    "po_date": "2026-04-23",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 35,
+        "unit_price": 399.71
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 18,
+        "unit_price": 3155.13
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 33,
+        "unit_price": 304.07
+      }
+    ],
+    "total": 80816.5,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100169",
+    "po_date": "2026-01-05",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 42,
+        "unit_price": 269.52
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 45,
+        "unit_price": 364.21
+      },
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 7,
+        "unit_price": 6640.6
+      }
+    ],
+    "total": 74193.49,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100170",
+    "po_date": "2026-05-28",
+    "vendor_id": "V022",
+    "vendor_name": "Vertex Pumps Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 42,
+        "unit_price": 2195.36
+      }
+    ],
+    "total": 92205.12,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100171",
+    "po_date": "2026-04-27",
+    "vendor_id": "V015",
+    "vendor_name": "Orion Lubricants",
+    "lines": [
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 10,
+        "unit_price": 5033.98
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 41,
+        "unit_price": 5014.06
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 7,
+        "unit_price": 440.65
+      },
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 27,
+        "unit_price": 741.74
+      }
+    ],
+    "total": 279027.79,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100172",
+    "po_date": "2026-04-13",
+    "vendor_id": "V021",
+    "vendor_name": "Umbra Lighting Co",
+    "lines": [
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 50,
+        "unit_price": 746.17
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 42,
+        "unit_price": 54.02
+      }
+    ],
+    "total": 39577.34,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100173",
+    "po_date": "2026-05-08",
+    "vendor_id": "V010",
+    "vendor_name": "Jupiter Safety Gear",
+    "lines": [
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 26,
+        "unit_price": 402.33
+      }
+    ],
+    "total": 10460.58,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100174",
+    "po_date": "2026-06-19",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 26,
+        "unit_price": 344.03
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 5,
+        "unit_price": 53.34
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 6,
+        "unit_price": 551.43
+      }
+    ],
+    "total": 12520.06,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100175",
+    "po_date": "2026-02-22",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 12,
+        "unit_price": 4364.79
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 6,
+        "unit_price": 49779.41
+      }
+    ],
+    "total": 351053.94,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100176",
+    "po_date": "2026-06-10",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 40,
+        "unit_price": 905.0
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 28,
+        "unit_price": 264.69
+      }
+    ],
+    "total": 43611.32,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100177",
+    "po_date": "2026-04-07",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 44,
+        "unit_price": 2247.17
+      }
+    ],
+    "total": 98875.48,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100178",
+    "po_date": "2026-01-22",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 29,
+        "unit_price": 5001.01
+      }
+    ],
+    "total": 145029.29,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100179",
+    "po_date": "2026-03-29",
+    "vendor_id": "V012",
+    "vendor_name": "Lotus Cleaning Services",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 5,
+        "unit_price": 323.33
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 1,
+        "unit_price": 388.99
+      }
+    ],
+    "total": 2005.64,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100180",
+    "po_date": "2026-01-24",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 6,
+        "unit_price": 551.79
+      }
+    ],
+    "total": 3310.74,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100181",
+    "po_date": "2026-06-29",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 12,
+        "unit_price": 565.61
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 17,
+        "unit_price": 36.65
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 35,
+        "unit_price": 453.39
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 13,
+        "unit_price": 387.6
+      }
+    ],
+    "total": 28317.82,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100182",
+    "po_date": "2026-01-17",
+    "vendor_id": "V010",
+    "vendor_name": "Jupiter Safety Gear",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 16,
+        "unit_price": 275.84
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 5,
+        "unit_price": 11542.11
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 11,
+        "unit_price": 1769.46
+      }
+    ],
+    "total": 81588.05,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100183",
+    "po_date": "2026-03-23",
+    "vendor_id": "V024",
+    "vendor_name": "Xcel Instruments",
+    "lines": [
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 17,
+        "unit_price": 2147.7
+      }
+    ],
+    "total": 36510.9,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100184",
+    "po_date": "2026-06-11",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 10,
+        "unit_price": 3378.49
+      },
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 25,
+        "unit_price": 158.71
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 1,
+        "unit_price": 53941.48
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 21,
+        "unit_price": 642.29
+      }
+    ],
+    "total": 105182.22,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100185",
+    "po_date": "2026-01-28",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 9,
+        "unit_price": 53404.09
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 14,
+        "unit_price": 435.82
+      },
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 3,
+        "unit_price": 879.98
+      }
+    ],
+    "total": 489378.23,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100186",
+    "po_date": "2026-03-06",
+    "vendor_id": "V010",
+    "vendor_name": "Jupiter Safety Gear",
+    "lines": [
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 41,
+        "unit_price": 398.92
+      }
+    ],
+    "total": 16355.72,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100187",
+    "po_date": "2026-04-18",
+    "vendor_id": "V024",
+    "vendor_name": "Xcel Instruments",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 14,
+        "unit_price": 283.93
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 26,
+        "unit_price": 182.05
+      }
+    ],
+    "total": 8708.32,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100188",
+    "po_date": "2026-05-20",
+    "vendor_id": "V022",
+    "vendor_name": "Vertex Pumps Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 9,
+        "unit_price": 36.56
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 11,
+        "unit_price": 4601.46
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 12,
+        "unit_price": 264.28
+      },
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 29,
+        "unit_price": 162.56
+      }
+    ],
+    "total": 58830.7,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100189",
+    "po_date": "2026-03-04",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 1,
+        "unit_price": 432.57
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 5,
+        "unit_price": 11900.98
+      },
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 1,
+        "unit_price": 294.1
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 9,
+        "unit_price": 37.31
+      }
+    ],
+    "total": 60567.36,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100191",
+    "po_date": "2026-02-27",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 26,
+        "unit_price": 285.83
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 43,
+        "unit_price": 3374.74
+      },
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 24,
+        "unit_price": 1236.35
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 39,
+        "unit_price": 351.44
+      }
+    ],
+    "total": 195923.96,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100192",
+    "po_date": "2026-01-17",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 10,
+        "unit_price": 6099.78
+      }
+    ],
+    "total": 60997.8,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100193",
+    "po_date": "2026-03-28",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 45,
+        "unit_price": 1462.99
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 36,
+        "unit_price": 354.4
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 39,
+        "unit_price": 3332.78
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 37,
+        "unit_price": 265.02
+      }
+    ],
+    "total": 218377.11,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100194",
+    "po_date": "2026-06-26",
+    "vendor_id": "V012",
+    "vendor_name": "Lotus Cleaning Services",
+    "lines": [
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 43,
+        "unit_price": 314.93
+      },
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 50,
+        "unit_price": 900.06
+      },
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 3,
+        "unit_price": 6593.44
+      }
+    ],
+    "total": 78325.31,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100195",
+    "po_date": "2026-06-05",
+    "vendor_id": "V021",
+    "vendor_name": "Umbra Lighting Co",
+    "lines": [
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 46,
+        "unit_price": 254.04
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 37,
+        "unit_price": 1444.07
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 6,
+        "unit_price": 13987.19
+      }
+    ],
+    "total": 149039.57,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100196",
+    "po_date": "2026-02-16",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 32,
+        "unit_price": 302.86
+      },
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 8,
+        "unit_price": 6359.79
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 21,
+        "unit_price": 394.4
+      }
+    ],
+    "total": 68852.24,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100197",
+    "po_date": "2026-03-26",
+    "vendor_id": "V021",
+    "vendor_name": "Umbra Lighting Co",
+    "lines": [
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 5,
+        "unit_price": 161.57
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 23,
+        "unit_price": 423.16
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 36,
+        "unit_price": 3292.45
+      },
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 8,
+        "unit_price": 6123.36
+      }
+    ],
+    "total": 178055.61,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100199",
+    "po_date": "2026-03-19",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 13,
+        "unit_price": 623.56
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 25,
+        "unit_price": 332.38
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 15,
+        "unit_price": 4580.11
+      }
+    ],
+    "total": 85117.43,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100200",
+    "po_date": "2026-01-18",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 41,
+        "unit_price": 718.81
+      },
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 38,
+        "unit_price": 912.05
+      }
+    ],
+    "total": 64129.11,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100202",
+    "po_date": "2026-02-05",
+    "vendor_id": "V021",
+    "vendor_name": "Umbra Lighting Co",
+    "lines": [
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 19,
+        "unit_price": 52.46
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 7,
+        "unit_price": 262.76
+      },
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 5,
+        "unit_price": 6505.49
+      }
+    ],
+    "total": 35363.51,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100203",
+    "po_date": "2026-01-25",
+    "vendor_id": "V010",
+    "vendor_name": "Jupiter Safety Gear",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 9,
+        "unit_price": 563.3
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 39,
+        "unit_price": 2322.9
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 7,
+        "unit_price": 374.78
+      }
+    ],
+    "total": 98286.26,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100204",
+    "po_date": "2026-01-11",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 26,
+        "unit_price": 164.04
+      }
+    ],
+    "total": 4265.04,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100205",
+    "po_date": "2026-03-07",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 47,
+        "unit_price": 306.0
+      }
+    ],
+    "total": 14382.0,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100206",
+    "po_date": "2026-05-16",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 49,
+        "unit_price": 324.19
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 36,
+        "unit_price": 196.76
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 37,
+        "unit_price": 267.77
+      }
+    ],
+    "total": 32876.16,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100207",
+    "po_date": "2026-04-02",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 38,
+        "unit_price": 2230.88
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 26,
+        "unit_price": 193.23
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 39,
+        "unit_price": 312.02
+      }
+    ],
+    "total": 101966.2,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100209",
+    "po_date": "2026-04-15",
+    "vendor_id": "V023",
+    "vendor_name": "Westend Furniture",
+    "lines": [
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 7,
+        "unit_price": 686.64
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 1,
+        "unit_price": 12293.48
+      }
+    ],
+    "total": 17099.96,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100210",
+    "po_date": "2026-02-25",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 49,
+        "unit_price": 56.08
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 1,
+        "unit_price": 563.02
+      },
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 8,
+        "unit_price": 5364.87
+      }
+    ],
+    "total": 46229.9,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100211",
+    "po_date": "2026-03-03",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 33,
+        "unit_price": 191.44
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 34,
+        "unit_price": 310.16
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 2,
+        "unit_price": 3389.77
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 47,
+        "unit_price": 2978.78
+      }
+    ],
+    "total": 163645.16,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100212",
+    "po_date": "2026-03-22",
+    "vendor_id": "V022",
+    "vendor_name": "Vertex Pumps Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 23,
+        "unit_price": 697.99
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 34,
+        "unit_price": 331.76
+      }
+    ],
+    "total": 27333.61,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100213",
+    "po_date": "2026-02-04",
+    "vendor_id": "V015",
+    "vendor_name": "Orion Lubricants",
+    "lines": [
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 6,
+        "unit_price": 263.4
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 13,
+        "unit_price": 2098.44
+      }
+    ],
+    "total": 28860.12,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100215",
+    "po_date": "2026-02-14",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 31,
+        "unit_price": 859.3
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 41,
+        "unit_price": 2212.07
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 49,
+        "unit_price": 446.3
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 2,
+        "unit_price": 55.78
+      }
+    ],
+    "total": 139313.43,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100216",
+    "po_date": "2026-03-30",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 19,
+        "unit_price": 284.02
+      }
+    ],
+    "total": 5396.38,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100217",
+    "po_date": "2026-04-07",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 5,
+        "unit_price": 6139.84
+      },
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 9,
+        "unit_price": 5138.87
+      }
+    ],
+    "total": 76949.03,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100218",
+    "po_date": "2026-05-31",
+    "vendor_id": "V022",
+    "vendor_name": "Vertex Pumps Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 17,
+        "unit_price": 4964.79
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 50,
+        "unit_price": 332.08
+      },
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 35,
+        "unit_price": 4052.56
+      }
+    ],
+    "total": 242845.03,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100219",
+    "po_date": "2026-05-28",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 17,
+        "unit_price": 330.62
+      },
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 4,
+        "unit_price": 5099.44
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 40,
+        "unit_price": 2982.19
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 44,
+        "unit_price": 285.83
+      }
+    ],
+    "total": 157882.42,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100220",
+    "po_date": "2026-02-25",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 6,
+        "unit_price": 707.42
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 30,
+        "unit_price": 1393.09
+      },
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 21,
+        "unit_price": 3007.71
+      }
+    ],
+    "total": 109199.13,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100221",
+    "po_date": "2026-03-14",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 18,
+        "unit_price": 313.58
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 10,
+        "unit_price": 458.87
+      },
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 42,
+        "unit_price": 916.91
+      }
+    ],
+    "total": 48743.36,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100223",
+    "po_date": "2026-04-04",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 43,
+        "unit_price": 37.16
+      },
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 41,
+        "unit_price": 1229.94
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 38,
+        "unit_price": 1835.56
+      }
+    ],
+    "total": 121776.7,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100226",
+    "po_date": "2026-04-02",
+    "vendor_id": "V015",
+    "vendor_name": "Orion Lubricants",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 47,
+        "unit_price": 2347.14
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 24,
+        "unit_price": 1880.96
+      }
+    ],
+    "total": 155458.62,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100227",
+    "po_date": "2026-06-25",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 7,
+        "unit_price": 37.4
+      },
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 17,
+        "unit_price": 428.57
+      },
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 11,
+        "unit_price": 165.24
+      }
+    ],
+    "total": 9365.13,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100228",
+    "po_date": "2026-03-31",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 8,
+        "unit_price": 11906.35
+      }
+    ],
+    "total": 95250.8,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100229",
+    "po_date": "2026-04-26",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 48,
+        "unit_price": 463.16
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 36,
+        "unit_price": 184.87
+      }
+    ],
+    "total": 28887.0,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100230",
+    "po_date": "2026-01-14",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 8,
+        "unit_price": 6145.07
+      }
+    ],
+    "total": 49160.56,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100231",
+    "po_date": "2026-05-17",
+    "vendor_id": "V007",
+    "vendor_name": "Greenleaf Stationers",
+    "lines": [
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 28,
+        "unit_price": 2033.16
+      }
+    ],
+    "total": 56928.48,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100232",
+    "po_date": "2026-06-22",
+    "vendor_id": "V003",
+    "vendor_name": "Crestline Packaging Co",
+    "lines": [
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 49,
+        "unit_price": 903.17
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 6,
+        "unit_price": 1512.95
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 33,
+        "unit_price": 394.86
+      }
+    ],
+    "total": 66363.41,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100233",
+    "po_date": "2026-04-20",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 17,
+        "unit_price": 270.52
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 6,
+        "unit_price": 2366.73
+      },
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 28,
+        "unit_price": 4037.25
+      }
+    ],
+    "total": 131842.22,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100234",
+    "po_date": "2026-03-14",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 43,
+        "unit_price": 2129.65
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 12,
+        "unit_price": 186.06
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 3,
+        "unit_price": 3426.97
+      },
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 7,
+        "unit_price": 5305.05
+      }
+    ],
+    "total": 141223.93,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100235",
+    "po_date": "2026-03-28",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 1,
+        "unit_price": 50195.34
+      }
+    ],
+    "total": 50195.34,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100236",
+    "po_date": "2026-02-08",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1020",
+        "description": "Welding rod 3.15mm (5kg)",
+        "quantity": 28,
+        "unit_price": 857.73
+      },
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 17,
+        "unit_price": 296.86
+      }
+    ],
+    "total": 29063.06,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100237",
+    "po_date": "2026-05-11",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 47,
+        "unit_price": 4161.21
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 1,
+        "unit_price": 255.88
+      },
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 16,
+        "unit_price": 687.15
+      },
+      {
+        "sku": "SKU-1016",
+        "description": "Network switch 24-port",
+        "quantity": 5,
+        "unit_price": 14240.77
+      }
+    ],
+    "total": 278031.0,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100238",
+    "po_date": "2026-02-19",
+    "vendor_id": "V009",
+    "vendor_name": "Indus Chemicals Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 6,
+        "unit_price": 6496.18
+      }
+    ],
+    "total": 38977.08,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100239",
+    "po_date": "2026-05-22",
+    "vendor_id": "V005",
+    "vendor_name": "Everest Electricals",
+    "lines": [
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 26,
+        "unit_price": 3287.37
+      }
+    ],
+    "total": 85471.62,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100240",
+    "po_date": "2026-05-10",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 26,
+        "unit_price": 2345.19
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 36,
+        "unit_price": 2087.47
+      }
+    ],
+    "total": 136123.86,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100241",
+    "po_date": "2026-04-08",
+    "vendor_id": "V020",
+    "vendor_name": "Titan Bearings Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 44,
+        "unit_price": 308.43
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 24,
+        "unit_price": 3216.31
+      }
+    ],
+    "total": 90762.36,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100242",
+    "po_date": "2026-06-16",
+    "vendor_id": "V022",
+    "vendor_name": "Vertex Pumps Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 4,
+        "unit_price": 181.1
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 28,
+        "unit_price": 331.65
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 42,
+        "unit_price": 305.89
+      }
+    ],
+    "total": 22857.98,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100243",
+    "po_date": "2026-05-23",
+    "vendor_id": "V018",
+    "vendor_name": "Ridge Textiles",
+    "lines": [
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 16,
+        "unit_price": 162.63
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 42,
+        "unit_price": 344.81
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 48,
+        "unit_price": 1401.62
+      },
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 11,
+        "unit_price": 686.21
+      }
+    ],
+    "total": 91910.17,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100244",
+    "po_date": "2026-02-28",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 39,
+        "unit_price": 1521.68
+      }
+    ],
+    "total": 59345.52,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100245",
+    "po_date": "2026-04-12",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 5,
+        "unit_price": 38.82
+      }
+    ],
+    "total": 194.1,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100246",
+    "po_date": "2026-02-25",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 24,
+        "unit_price": 280.18
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 31,
+        "unit_price": 55.57
+      }
+    ],
+    "total": 8446.99,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100247",
+    "po_date": "2026-04-06",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 6,
+        "unit_price": 2216.34
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 7,
+        "unit_price": 49776.94
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 35,
+        "unit_price": 271.03
+      }
+    ],
+    "total": 371222.67,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100248",
+    "po_date": "2026-01-12",
+    "vendor_id": "V012",
+    "vendor_name": "Lotus Cleaning Services",
+    "lines": [
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 12,
+        "unit_price": 1240.93
+      }
+    ],
+    "total": 14891.16,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100249",
+    "po_date": "2026-02-17",
+    "vendor_id": "V007",
+    "vendor_name": "Greenleaf Stationers",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 32,
+        "unit_price": 267.09
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 25,
+        "unit_price": 441.59
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 9,
+        "unit_price": 395.16
+      }
+    ],
+    "total": 23143.07,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100250",
+    "po_date": "2026-01-09",
+    "vendor_id": "V008",
+    "vendor_name": "Horizon Hardware Traders",
+    "lines": [
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 1,
+        "unit_price": 389.01
+      }
+    ],
+    "total": 389.01,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100251",
+    "po_date": "2026-03-12",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 38,
+        "unit_price": 37.92
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 12,
+        "unit_price": 4945.78
+      }
+    ],
+    "total": 60790.32,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100252",
+    "po_date": "2026-02-21",
+    "vendor_id": "V015",
+    "vendor_name": "Orion Lubricants",
+    "lines": [
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 38,
+        "unit_price": 1276.51
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 47,
+        "unit_price": 195.65
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 5,
+        "unit_price": 53153.08
+      },
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 41,
+        "unit_price": 1426.15
+      }
+    ],
+    "total": 381940.48,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100253",
+    "po_date": "2026-06-08",
+    "vendor_id": "V003",
+    "vendor_name": "Crestline Packaging Co",
+    "lines": [
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 22,
+        "unit_price": 636.06
+      },
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 2,
+        "unit_price": 381.35
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 1,
+        "unit_price": 543.93
+      }
+    ],
+    "total": 15299.95,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100254",
+    "po_date": "2026-05-31",
+    "vendor_id": "V015",
+    "vendor_name": "Orion Lubricants",
+    "lines": [
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 18,
+        "unit_price": 433.65
+      },
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 6,
+        "unit_price": 53439.98
+      }
+    ],
+    "total": 328445.58,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100255",
+    "po_date": "2026-01-27",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1007",
+        "description": "Nitrile gloves (box of 100)",
+        "quantity": 4,
+        "unit_price": 716.6
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 27,
+        "unit_price": 2235.6
+      },
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 50,
+        "unit_price": 189.2
+      }
+    ],
+    "total": 72687.6,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100257",
+    "po_date": "2026-04-13",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1029",
+        "description": "Safety goggles",
+        "quantity": 10,
+        "unit_price": 155.56
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 29,
+        "unit_price": 1843.12
+      },
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 9,
+        "unit_price": 277.13
+      }
+    ],
+    "total": 57500.25,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100259",
+    "po_date": "2026-06-27",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 8,
+        "unit_price": 267.0
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 14,
+        "unit_price": 2155.24
+      },
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 34,
+        "unit_price": 2370.41
+      }
+    ],
+    "total": 112903.3,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100260",
+    "po_date": "2026-06-13",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1026",
+        "description": "Whiteboard marker (pack of 10)",
+        "quantity": 47,
+        "unit_price": 187.6
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 40,
+        "unit_price": 256.16
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 4,
+        "unit_price": 12283.26
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 10,
+        "unit_price": 628.48
+      }
+    ],
+    "total": 74481.44,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100261",
+    "po_date": "2026-01-09",
+    "vendor_id": "V012",
+    "vendor_name": "Lotus Cleaning Services",
+    "lines": [
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 28,
+        "unit_price": 645.24
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 33,
+        "unit_price": 256.1
+      }
+    ],
+    "total": 26518.02,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100262",
+    "po_date": "2026-02-03",
+    "vendor_id": "V024",
+    "vendor_name": "Xcel Instruments",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 1,
+        "unit_price": 566.88
+      },
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 49,
+        "unit_price": 4229.82
+      }
+    ],
+    "total": 207828.06,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100265",
+    "po_date": "2026-06-28",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1003",
+        "description": "Steel washer 8mm (box of 500)",
+        "quantity": 46,
+        "unit_price": 374.7
+      },
+      {
+        "sku": "SKU-1009",
+        "description": "Ball bearing 6204",
+        "quantity": 20,
+        "unit_price": 300.36
+      }
+    ],
+    "total": 23243.4,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100266",
+    "po_date": "2026-03-09",
+    "vendor_id": "V014",
+    "vendor_name": "Nova Cables Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 16,
+        "unit_price": 290.85
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 30,
+        "unit_price": 3231.61
+      }
+    ],
+    "total": 101601.9,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100268",
+    "po_date": "2026-05-24",
+    "vendor_id": "V010",
+    "vendor_name": "Jupiter Safety Gear",
+    "lines": [
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 35,
+        "unit_price": 308.82
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 24,
+        "unit_price": 679.07
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 11,
+        "unit_price": 251.21
+      }
+    ],
+    "total": 29869.69,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100269",
+    "po_date": "2026-01-28",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 22,
+        "unit_price": 643.58
+      }
+    ],
+    "total": 14158.76,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100270",
+    "po_date": "2026-04-01",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 10,
+        "unit_price": 12356.52
+      },
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 40,
+        "unit_price": 4095.76
+      }
+    ],
+    "total": 287395.6,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100272",
+    "po_date": "2026-03-02",
+    "vendor_id": "V016",
+    "vendor_name": "Pioneer Steel Works",
+    "lines": [
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 23,
+        "unit_price": 54.54
+      }
+    ],
+    "total": 1254.42,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100273",
+    "po_date": "2026-01-22",
+    "vendor_id": "V019",
+    "vendor_name": "Sunrise Paper Mills",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 44,
+        "unit_price": 280.74
+      },
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 11,
+        "unit_price": 4605.7
+      }
+    ],
+    "total": 63015.26,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100274",
+    "po_date": "2026-05-14",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 6,
+        "unit_price": 53684.2
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 32,
+        "unit_price": 530.74
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 46,
+        "unit_price": 55.39
+      }
+    ],
+    "total": 341636.82,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100275",
+    "po_date": "2026-05-29",
+    "vendor_id": "V010",
+    "vendor_name": "Jupiter Safety Gear",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 1,
+        "unit_price": 54216.4
+      }
+    ],
+    "total": 54216.4,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100276",
+    "po_date": "2026-05-18",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1021",
+        "description": "Floor cleaner 5L",
+        "quantity": 14,
+        "unit_price": 411.15
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 22,
+        "unit_price": 461.34
+      }
+    ],
+    "total": 15905.58,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100277",
+    "po_date": "2026-06-18",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 6,
+        "unit_price": 50168.6
+      },
+      {
+        "sku": "SKU-1019",
+        "description": "Cutting tool insert set",
+        "quantity": 28,
+        "unit_price": 2189.17
+      },
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 38,
+        "unit_price": 291.23
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 6,
+        "unit_price": 11315.53
+      }
+    ],
+    "total": 441268.28,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100278",
+    "po_date": "2026-05-30",
+    "vendor_id": "V022",
+    "vendor_name": "Vertex Pumps Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 37,
+        "unit_price": 4091.28
+      }
+    ],
+    "total": 151377.36,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100279",
+    "po_date": "2026-05-17",
+    "vendor_id": "V011",
+    "vendor_name": "Kaveri Plastics",
+    "lines": [
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 3,
+        "unit_price": 1863.68
+      },
+      {
+        "sku": "SKU-1014",
+        "description": "Office chair ergonomic",
+        "quantity": 9,
+        "unit_price": 6289.98
+      }
+    ],
+    "total": 62200.86,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100280",
+    "po_date": "2026-04-29",
+    "vendor_id": "V003",
+    "vendor_name": "Crestline Packaging Co",
+    "lines": [
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 42,
+        "unit_price": 1823.38
+      }
+    ],
+    "total": 76581.96,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100281",
+    "po_date": "2026-06-07",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1027",
+        "description": "Plastic crate 40L",
+        "quantity": 42,
+        "unit_price": 263.32
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 40,
+        "unit_price": 54.9
+      }
+    ],
+    "total": 13255.44,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100282",
+    "po_date": "2026-02-17",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 6,
+        "unit_price": 566.56
+      },
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 5,
+        "unit_price": 12146.27
+      }
+    ],
+    "total": 64130.71,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100283",
+    "po_date": "2026-01-05",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 1,
+        "unit_price": 5126.83
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 22,
+        "unit_price": 1757.78
+      },
+      {
+        "sku": "SKU-1005",
+        "description": "LED panel light 18W",
+        "quantity": 14,
+        "unit_price": 666.99
+      },
+      {
+        "sku": "SKU-1028",
+        "description": "Stainless pipe 1 inch (6m)",
+        "quantity": 1,
+        "unit_price": 3155.12
+      }
+    ],
+    "total": 56290.97,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100284",
+    "po_date": "2026-01-24",
+    "vendor_id": "V017",
+    "vendor_name": "Quantum IT Hardware",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 1,
+        "unit_price": 1380.86
+      }
+    ],
+    "total": 1380.86,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100285",
+    "po_date": "2026-05-20",
+    "vendor_id": "V020",
+    "vendor_name": "Titan Bearings Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 47,
+        "unit_price": 54.1
+      }
+    ],
+    "total": 2542.7,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100286",
+    "po_date": "2026-02-27",
+    "vendor_id": "V004",
+    "vendor_name": "Delta Office Mart",
+    "lines": [
+      {
+        "sku": "SKU-1015",
+        "description": "Laptop 14 inch business",
+        "quantity": 1,
+        "unit_price": 53857.31
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 28,
+        "unit_price": 253.07
+      }
+    ],
+    "total": 60943.27,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100287",
+    "po_date": "2026-01-12",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1012",
+        "description": "Centrifugal pump 1HP",
+        "quantity": 2,
+        "unit_price": 12173.54
+      }
+    ],
+    "total": 24347.08,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100288",
+    "po_date": "2026-03-21",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 46,
+        "unit_price": 4158.61
+      }
+    ],
+    "total": 191296.06,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100289",
+    "po_date": "2026-04-25",
+    "vendor_id": "V002",
+    "vendor_name": "Bharat Fasteners Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1023",
+        "description": "Fire extinguisher 4kg",
+        "quantity": 13,
+        "unit_price": 2209.16
+      }
+    ],
+    "total": 28719.08,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100290",
+    "po_date": "2026-01-14",
+    "vendor_id": "V025",
+    "vendor_name": "Zenith Valves Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1002",
+        "description": "Hex nut M8 (box of 100)",
+        "quantity": 41,
+        "unit_price": 307.73
+      },
+      {
+        "sku": "SKU-1025",
+        "description": "Extension board 6-socket",
+        "quantity": 10,
+        "unit_price": 348.86
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 23,
+        "unit_price": 1883.99
+      },
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 40,
+        "unit_price": 4400.66
+      }
+    ],
+    "total": 235463.7,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100291",
+    "po_date": "2026-01-01",
+    "vendor_id": "V003",
+    "vendor_name": "Crestline Packaging Co",
+    "lines": [
+      {
+        "sku": "SKU-1011",
+        "description": "Industrial lubricant grease 5kg",
+        "quantity": 46,
+        "unit_price": 1202.42
+      },
+      {
+        "sku": "SKU-1008",
+        "description": "A4 paper ream 75gsm",
+        "quantity": 31,
+        "unit_price": 270.99
+      },
+      {
+        "sku": "SKU-1017",
+        "description": "Cardboard carton 5-ply",
+        "quantity": 36,
+        "unit_price": 38.11
+      },
+      {
+        "sku": "SKU-1006",
+        "description": "Safety helmet",
+        "quantity": 29,
+        "unit_price": 541.22
+      }
+    ],
+    "total": 80779.35,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100293",
+    "po_date": "2026-05-09",
+    "vendor_id": "V001",
+    "vendor_name": "Acme Industrial Supplies Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 47,
+        "unit_price": 56.19
+      },
+      {
+        "sku": "SKU-1001",
+        "description": "Hex bolt M8 (box of 100)",
+        "quantity": 24,
+        "unit_price": 462.8
+      },
+      {
+        "sku": "SKU-1022",
+        "description": "Cotton fabric roll 50m",
+        "quantity": 8,
+        "unit_price": 5390.91
+      }
+    ],
+    "total": 56875.41,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100294",
+    "po_date": "2026-04-09",
+    "vendor_id": "V006",
+    "vendor_name": "Falcon Logistics Pvt Ltd",
+    "lines": [
+      {
+        "sku": "SKU-1013",
+        "description": "Ball valve 2 inch",
+        "quantity": 38,
+        "unit_price": 1383.02
+      }
+    ],
+    "total": 52554.76,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100297",
+    "po_date": "2026-01-12",
+    "vendor_id": "V008",
+    "vendor_name": "Horizon Hardware Traders",
+    "lines": [
+      {
+        "sku": "SKU-1030",
+        "description": "Toner cartridge black",
+        "quantity": 28,
+        "unit_price": 4848.33
+      },
+      {
+        "sku": "SKU-1004",
+        "description": "Copper cable 2.5mm (100m)",
+        "quantity": 5,
+        "unit_price": 4331.9
+      },
+      {
+        "sku": "SKU-1024",
+        "description": "Digital multimeter",
+        "quantity": 21,
+        "unit_price": 1916.26
+      }
+    ],
+    "total": 197654.2,
+    "currency": "INR"
+  },
+  {
+    "po_number": "PO-100298",
+    "po_date": "2026-01-31",
+    "vendor_id": "V013",
+    "vendor_name": "Meridian Tools & Dies",
+    "lines": [
+      {
+        "sku": "SKU-1010",
+        "description": "Hydraulic oil 20L",
+        "quantity": 6,
+        "unit_price": 2973.98
+      },
+      {
+        "sku": "SKU-1018",
+        "description": "Packing tape 48mm",
+        "quantity": 21,
+        "unit_price": 52.34
+      }
+    ],
+    "total": 18943.02,
+    "currency": "INR"
+  }
+]

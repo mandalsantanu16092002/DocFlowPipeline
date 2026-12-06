@@ -1,0 +1,856 @@
+[
+  {
+    "vendor_id": "V005",
+    "invoice_number": "INV-2025-30969-000",
+    "total": 71391.1,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V022",
+    "invoice_number": "INV-2026-97835-009",
+    "total": 705867.29,
+    "paid_date": "2026-04-18",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V008",
+    "invoice_number": "INV-2025-60422-000",
+    "total": 76873.52,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V011",
+    "invoice_number": "INV-2026-58689-015",
+    "total": 94987.64,
+    "paid_date": "2026-07-25",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V019",
+    "invoice_number": "INV-2026-21053-020",
+    "total": 126536.19,
+    "paid_date": "2026-05-02",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V016",
+    "invoice_number": "INV-2026-80143-022",
+    "total": 271573.46,
+    "paid_date": "2026-06-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V024",
+    "invoice_number": "INV-2026-78723-023",
+    "total": 132347.69,
+    "paid_date": "2026-07-13",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V008",
+    "invoice_number": "INV-2026-22924-027",
+    "total": 135715.19,
+    "paid_date": "2026-06-03",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V004",
+    "invoice_number": "INV-2025-37124-000",
+    "total": 72586.92,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V019",
+    "invoice_number": "INV-2025-22208-000",
+    "total": 65918.41,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V022",
+    "invoice_number": "INV-2025-70423-000",
+    "total": 5032.07,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V001",
+    "invoice_number": "INV-2025-87662-000",
+    "total": 28961.39,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V019",
+    "invoice_number": "INV-2025-72650-000",
+    "total": 561.17,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V019",
+    "invoice_number": "INV-2025-84127-000",
+    "total": 9817.87,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V006",
+    "invoice_number": "INV-2026-43640-041",
+    "total": 4993.0,
+    "paid_date": "2026-02-10",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V020",
+    "invoice_number": "INV-2026-41135-043",
+    "total": 312348.83,
+    "paid_date": "2026-04-04",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V008",
+    "invoice_number": "INV-2025-68856-000",
+    "total": 15972.67,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V006",
+    "invoice_number": "INV-2026-38091-047",
+    "total": 7861.63,
+    "paid_date": "2026-07-02",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V005",
+    "invoice_number": "INV-2025-77045-000",
+    "total": 89948.93,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V006",
+    "invoice_number": "INV-2025-71122-000",
+    "total": 64017.19,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V025",
+    "invoice_number": "INV-2025-47070-000",
+    "total": 2711.16,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V002",
+    "invoice_number": "INV-2025-92511-000",
+    "total": 69735.61,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V019",
+    "invoice_number": "INV-2025-67367-000",
+    "total": 34636.51,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V007",
+    "invoice_number": "INV-2025-60523-000",
+    "total": 12333.08,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V009",
+    "invoice_number": "INV-2025-88311-000",
+    "total": 5642.94,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V006",
+    "invoice_number": "INV-2025-20287-000",
+    "total": 60985.19,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V019",
+    "invoice_number": "INV-2026-75860-066",
+    "total": 72683.47,
+    "paid_date": "2026-06-01",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V001",
+    "invoice_number": "INV-2025-90358-000",
+    "total": 31207.13,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V008",
+    "invoice_number": "INV-2025-69682-000",
+    "total": 55786.78,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V018",
+    "invoice_number": "INV-2025-11930-000",
+    "total": 44675.37,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V018",
+    "invoice_number": "INV-2026-77844-074",
+    "total": 6865.3,
+    "paid_date": "2026-06-14",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V002",
+    "invoice_number": "INV-2026-88944-076",
+    "total": 189379.38,
+    "paid_date": "2026-07-26",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V023",
+    "invoice_number": "INV-2025-47982-000",
+    "total": 70879.96,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V012",
+    "invoice_number": "INV-2025-67577-000",
+    "total": 78108.05,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V002",
+    "invoice_number": "INV-2025-60777-000",
+    "total": 46693.34,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V010",
+    "invoice_number": "INV-2025-69464-000",
+    "total": 53333.24,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V022",
+    "invoice_number": "INV-2026-98892-084",
+    "total": 491509.07,
+    "paid_date": "2026-04-17",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V017",
+    "invoice_number": "INV-2026-93568-085",
+    "total": 133316.48,
+    "paid_date": "2026-05-28",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V002",
+    "invoice_number": "INV-2025-72717-000",
+    "total": 66495.52,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V019",
+    "invoice_number": "INV-2025-75979-000",
+    "total": 20289.66,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V024",
+    "invoice_number": "INV-2025-45985-000",
+    "total": 39833.05,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V014",
+    "invoice_number": "INV-2026-43158-095",
+    "total": 196564.64,
+    "paid_date": "2026-07-10",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V008",
+    "invoice_number": "INV-2026-94466-096",
+    "total": 107254.53,
+    "paid_date": "2026-07-03",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V016",
+    "invoice_number": "INV-2026-97876-100",
+    "total": 704309.22,
+    "paid_date": "2026-02-23",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V006",
+    "invoice_number": "INV-2025-86767-000",
+    "total": 82187.43,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V025",
+    "invoice_number": "INV-2026-95733-102",
+    "total": 163898.01,
+    "paid_date": "2026-01-31",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V025",
+    "invoice_number": "INV-2025-42847-000",
+    "total": 10764.1,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V017",
+    "invoice_number": "INV-2025-62709-000",
+    "total": 59032.35,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V015",
+    "invoice_number": "INV-2026-65982-110",
+    "total": 19340.99,
+    "paid_date": "2026-03-03",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V015",
+    "invoice_number": "INV-2025-81359-000",
+    "total": 15858.49,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V001",
+    "invoice_number": "INV-2026-78618-115",
+    "total": 31870.8,
+    "paid_date": "2026-08-02",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V001",
+    "invoice_number": "INV-2025-96066-000",
+    "total": 22887.06,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V009",
+    "invoice_number": "INV-2025-36082-000",
+    "total": 85379.64,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V025",
+    "invoice_number": "INV-2025-23508-000",
+    "total": 63252.47,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V009",
+    "invoice_number": "INV-2025-33791-000",
+    "total": 41615.42,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V001",
+    "invoice_number": "INV-2025-79045-000",
+    "total": 12787.57,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V009",
+    "invoice_number": "INV-2025-39401-000",
+    "total": 2648.08,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V022",
+    "invoice_number": "INV-2025-53741-000",
+    "total": 11092.41,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V024",
+    "invoice_number": "INV-2025-71599-000",
+    "total": 13523.49,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V017",
+    "invoice_number": "INV-2025-74828-000",
+    "total": 5893.89,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V011",
+    "invoice_number": "INV-2025-62455-000",
+    "total": 17321.84,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V004",
+    "invoice_number": "INV-2026-82129-131",
+    "total": 153260.72,
+    "paid_date": "2026-03-24",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V006",
+    "invoice_number": "INV-2025-51302-000",
+    "total": 61489.1,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V004",
+    "invoice_number": "INV-2025-30750-000",
+    "total": 32518.42,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V009",
+    "invoice_number": "INV-2025-68918-000",
+    "total": 34297.79,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V005",
+    "invoice_number": "INV-2025-73784-000",
+    "total": 39783.05,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V010",
+    "invoice_number": "INV-2026-30542-146",
+    "total": 311053.32,
+    "paid_date": "2026-02-11",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V014",
+    "invoice_number": "INV-2025-47279-000",
+    "total": 81736.09,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V016",
+    "invoice_number": "INV-2025-68114-000",
+    "total": 57554.29,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V024",
+    "invoice_number": "INV-2025-75735-000",
+    "total": 13702.5,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V004",
+    "invoice_number": "INV-2025-42636-000",
+    "total": 16373.58,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V010",
+    "invoice_number": "INV-2025-73627-000",
+    "total": 31878.15,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V013",
+    "invoice_number": "INV-2025-34837-000",
+    "total": 73596.86,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V012",
+    "invoice_number": "INV-2025-92067-000",
+    "total": 86925.17,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V005",
+    "invoice_number": "INV-2025-20408-000",
+    "total": 35127.63,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V002",
+    "invoice_number": "INV-2026-62352-184",
+    "total": 124115.02,
+    "paid_date": "2026-06-27",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V005",
+    "invoice_number": "INV-2025-72227-000",
+    "total": 43305.65,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V018",
+    "invoice_number": "INV-2025-45553-000",
+    "total": 78790.26,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V012",
+    "invoice_number": "INV-2025-70645-000",
+    "total": 52566.54,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V018",
+    "invoice_number": "INV-2026-57360-196",
+    "total": 81245.64,
+    "paid_date": "2026-03-03",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V005",
+    "invoice_number": "INV-2025-29876-000",
+    "total": 38708.58,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V013",
+    "invoice_number": "INV-2025-15500-000",
+    "total": 3755.96,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V010",
+    "invoice_number": "INV-2025-37827-000",
+    "total": 52609.42,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V001",
+    "invoice_number": "INV-2026-22954-205",
+    "total": 16970.76,
+    "paid_date": "2026-04-10",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V016",
+    "invoice_number": "INV-2025-46101-000",
+    "total": 30173.84,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V022",
+    "invoice_number": "INV-2026-26014-212",
+    "total": 32253.66,
+    "paid_date": "2026-05-01",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V025",
+    "invoice_number": "INV-2025-89525-000",
+    "total": 20225.56,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V020",
+    "invoice_number": "INV-2025-52526-000",
+    "total": 77831.08,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V006",
+    "invoice_number": "INV-2025-26894-000",
+    "total": 27756.48,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V001",
+    "invoice_number": "INV-2025-10730-000",
+    "total": 29495.91,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V005",
+    "invoice_number": "INV-2025-47415-000",
+    "total": 3398.28,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V002",
+    "invoice_number": "INV-2025-11720-000",
+    "total": 46758.25,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V004",
+    "invoice_number": "INV-2026-40040-230",
+    "total": 58009.46,
+    "paid_date": "2026-02-09",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V017",
+    "invoice_number": "INV-2025-56605-000",
+    "total": 52409.77,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V019",
+    "invoice_number": "INV-2025-18311-000",
+    "total": 8481.78,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V025",
+    "invoice_number": "INV-2026-62508-237",
+    "total": 328076.58,
+    "paid_date": "2026-05-26",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V009",
+    "invoice_number": "INV-2025-84346-000",
+    "total": 37766.98,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V020",
+    "invoice_number": "INV-2025-72191-000",
+    "total": 7535.27,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V018",
+    "invoice_number": "INV-2026-59742-243",
+    "total": 133460.29,
+    "paid_date": "2026-06-21",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V013",
+    "invoice_number": "INV-2026-81476-244",
+    "total": 70027.71,
+    "paid_date": "2026-03-22",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V001",
+    "invoice_number": "INV-2025-18776-000",
+    "total": 75909.14,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V014",
+    "invoice_number": "INV-2025-99946-000",
+    "total": 58756.53,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V017",
+    "invoice_number": "INV-2026-73107-247",
+    "total": 438042.75,
+    "paid_date": "2026-04-18",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V012",
+    "invoice_number": "INV-2025-84647-000",
+    "total": 12686.7,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V025",
+    "invoice_number": "INV-2025-72491-000",
+    "total": 15044.97,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V003",
+    "invoice_number": "INV-2025-54786-000",
+    "total": 17090.15,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V005",
+    "invoice_number": "INV-2025-99165-000",
+    "total": 58718.57,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V017",
+    "invoice_number": "INV-2026-68024-260",
+    "total": 87888.1,
+    "paid_date": "2026-07-17",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V012",
+    "invoice_number": "INV-2026-62048-261",
+    "total": 31291.26,
+    "paid_date": "2026-02-05",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V014",
+    "invoice_number": "INV-2025-40407-000",
+    "total": 59864.07,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V017",
+    "invoice_number": "INV-2026-36792-269",
+    "total": 16707.34,
+    "paid_date": "2026-02-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V002",
+    "invoice_number": "INV-2026-88404-270",
+    "total": 339126.81,
+    "paid_date": "2026-04-18",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V017",
+    "invoice_number": "INV-2025-19366-000",
+    "total": 39979.11,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V001",
+    "invoice_number": "INV-2026-76137-277",
+    "total": 626587.19,
+    "paid_date": "2026-07-10",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V006",
+    "invoice_number": "INV-2025-46313-000",
+    "total": 49186.76,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V013",
+    "invoice_number": "INV-2026-11833-282",
+    "total": 75674.24,
+    "paid_date": "2026-03-10",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V006",
+    "invoice_number": "INV-2025-48232-000",
+    "total": 67068.02,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V017",
+    "invoice_number": "INV-2026-84411-284",
+    "total": 1770.17,
+    "paid_date": "2026-02-17",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V006",
+    "invoice_number": "INV-2025-41420-000",
+    "total": 44952.08,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V002",
+    "invoice_number": "INV-2025-46178-000",
+    "total": 3402.82,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V013",
+    "invoice_number": "INV-2025-30377-000",
+    "total": 44407.27,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  },
+  {
+    "vendor_id": "V025",
+    "invoice_number": "INV-2025-58773-000",
+    "total": 68974.38,
+    "paid_date": "2026-01-15",
+    "note": "previously paid"
+  }
+]

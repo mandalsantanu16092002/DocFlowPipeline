@@ -1,0 +1,36 @@
+# DocFlow process definition: invoice three-way match.
+# Compiled by `docflow.dsl.compiler` into a run plan, then executed by the workflow engine.
+name: invoice_three_way_match
+version: 1
+description: Classify, extract, 3-way match, then auto-approve or route to a human reviewer.
+start: classify
+defaults:
+  slot: A
+  prompt_version: v2
+steps:
+  - id: classify
+    type: agent
+    agent: classifier
+    next: extract
+  - id: extract
+    type: agent
+    agent: extractor
+    tools: [kg_find_vendor, kg_find_item, kg_get_item]   # KG grounding (Phase 9); `tools: []` disables it
+    next: reason
+  - id: reason
+    type: agent
+    agent: reasoner
+    tools: [kg_find_vendor, kg_get_po, history_lookup]
+    next: decide
+  - id: decide
+    type: decision
+    auto_approve_if:
+      no_exceptions: true
+      min_confidence: 0.67   # set by scripts/run_eval.py (exact FAR bound on dev)
+    on_pass: auto_approve
+    on_fail: human_review
+  - id: auto_approve
+    type: complete
+  - id: human_review
+    type: human_review
+    queue: low_confidence

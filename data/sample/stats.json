@@ -1,0 +1,20 @@
+{
+  "n_cases": 300,
+  "splits": {
+    "dev": 92,
+    "test": 208
+  },
+  "status": {
+    "match": 135,
+    "exception": 165
+  },
+  "faults": {
+    "quantity_mismatch": 42,
+    "wrong_amount": 39,
+    "vendor_mismatch": 37,
+    "missing_po": 37,
+    "ocr_noise": 69,
+    "duplicate_invoice": 38
+  },
+  "n_documents": 826
+}
