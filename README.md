@@ -238,3 +238,50 @@ python scripts/run_eval.py --data data_eval --out reports_noground --no-groundin
 ```
 Held-out test (mock mode): field F1 0.980 -> 0.987 (paired CI +0.0058..+0.0075), 275 fields fixed, 0 newly broken. Not improved:
 automation (35.2% -> 32.6% at the same 2% target) and field calibration (ECE +0.003). Both are stated in the doc.
+
+
+
+## Application Preview
+
+### 1. Reviewer Dashboard
+
+Confidence-based review queue with workflow statistics,
+automatic approvals, and labelled feedback examples.
+
+![Reviewer Dashboard](docs/screenshots/reviewer_dashboard.png)
+
+### 2. Document Intelligence
+
+Document classification, structured field extraction,
+editable predictions, and field-level confidence scores.
+
+![Document Intelligence](docs/screenshots/document_review.png)
+
+### 3. Knowledge Graph Reasoning and Human-in-the-Loop Review
+
+Three-way matching between invoices, purchase orders,
+and goods receipts, with evidence-based validation,
+exception detection, and human correction controls.
+
+![Human Review](docs/screenshots/human_review.png)
+
+## Evaluation Visualizations
+
+### Model and Prompt Comparison
+
+![Model Comparison](reports/fig_configs.png)
+
+### Confidence Calibration
+
+![Reliability Diagram](reports/fig_reliability.png)
+
+### Automation and False-Approval Threshold
+
+![Threshold Analysis](reports/fig_thresholds.png)
+
+> All reported LLM evaluation metrics are obtained in
+> deterministic mock mode and validate the evaluation
+> methodology rather than real commercial LLM performance.
+
+[![CI](https://github.com/mandalsantanu16092002/DocFlowPipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/mandalsantanu16092002/DocFlowPipeline/actions/workflows/ci.yml)
+
